@@ -221,14 +221,51 @@
   "knowledge-graph": {
     "source": "typerighter/src/client/theme-default/components/custom/knowledge-graph/TdKnowledgeGraph.vue",
     "props": {
-      "overlay": {
+      "hideExpand": {
         "schema": {
           "type": [
             "boolean",
             "null"
           ]
         },
-        "description": "Render as full-screen overlay instead of inline"
+        "description": "Hide the \"Open in overlay\" button when already inside a panel"
+      }
+    }
+  },
+  "pdf-card": {
+    "source": "typerighter/src/client/theme-default/components/custom/pdf-viewer/TdPdfCard.vue",
+    "props": {
+      "src": {
+        "schema": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "description": "PDF source URL"
+      },
+      "label": {
+        "schema": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "description": "Display label for the PDF card"
+      }
+    }
+  },
+  "pdf-viewer": {
+    "source": "typerighter/src/client/theme-default/components/custom/pdf-viewer/TdPdfViewer.vue",
+    "props": {
+      "src": {
+        "schema": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "description": "PDF source URL"
       }
     }
   },

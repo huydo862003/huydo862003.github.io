@@ -8,7 +8,7 @@ This folder documents all the research I've conducted to converge on a solution 
 
 The compiler intentionally just needs a file system interface to resolve imports, etc. So the task of designing filesystem is quite isolated with the compiler's internals.
 
-[[directory-index]]
+[[[directory-index]]]
 
 ## Constraints
 

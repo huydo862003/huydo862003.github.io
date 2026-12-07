@@ -8,4 +8,4 @@ A structured progression through programming language theory, from the mathemati
 
 Disclaimer: The phases are suggested by ChatGPT. I'll adjust as I go on. My path focuses on type theory, computational theory and proofs.
 
-[[directory-index]]
+[[[directory-index]]]

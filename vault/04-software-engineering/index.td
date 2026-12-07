@@ -5,4 +5,4 @@ _icon: icon.wrench
 status: 'active'
 ---
 
-[[directory-index]]
+[[[directory-index]]]

@@ -1,3 +1,3 @@
 Working definitions for the vocabulary used across this site.
 
-[[glossary-index]]
+[[[glossary-index]]]

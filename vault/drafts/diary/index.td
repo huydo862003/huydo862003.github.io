@@ -2,7 +2,7 @@
 _label: "Diary"
 ---
 
-[[directory-index]]
+[[[directory-index]]]
 
 Pseudonyms & recall hints:
 

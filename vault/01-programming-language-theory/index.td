@@ -25,4 +25,4 @@ Parsing, type systems, compilers, and the theory behind how languages work.
 :::
 :::
 
-[[directory-index]]
+[[[directory-index]]]

@@ -2,4 +2,4 @@
 _label: "Flashcards"
 ---
 
-[[deck-set {name="Design"}]]
+[[[deck-set {name="Design"}]]]

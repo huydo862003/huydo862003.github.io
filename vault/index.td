@@ -28,7 +28,7 @@ I'd love to learn and discuss this with someone else (I admit that I can be a bi
 
 Parsers, type systems, distributed systems, design... Notes I take as I learn, mostly incomplete, sometimes wrong.
 
-[[directory-index]]
+[[[directory-index]]]
 
 ## Projects & Research
 

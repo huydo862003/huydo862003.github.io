@@ -2,4 +2,4 @@
 _label: "Flashcards"
 ---
 
-[[deck-set {name="Programming Language Theory"}]]
+[[[deck-set {name="Programming Language Theory"}]]]
