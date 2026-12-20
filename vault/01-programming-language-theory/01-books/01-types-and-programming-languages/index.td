@@ -16,9 +16,20 @@ tags:
 
 **About**: Type systems + Programming languages (from type-theoretic view).
 
-- Software engineering: detecting errors early, maintenance tool (changing a datatype declaration makes all inconsistent uses fail), enforcing abstraction via module interfaces, machine-checked documentation.
-- Language design - High-performance compiler implementation: type info drives optimization and code-generation; region inference (ML Kit) can replace garbage collection with stack-based memory management.
-- Security: static typing is at the core of Java's security model and Proof-Carrying Code; security ideas (e.g., information-flow analysis) reappear as type analyses.
+Their applications:
+
+- Software engineering:
+  - Detecting errors early.
+  - Maintenance tool (changing a datatype declaration makes all inconsistent uses fail).
+  - Enforcing abstraction via module interfaces.
+  - Machine-checked documentation.
+- Language design
+- High-performance compiler implementation:
+  - Type info drives optimization and code-generation.
+  - Region inference (ML Kit) can replace garbage collection with stack-based memory management.
+- Security:
+  - Static typing is at the core of Java's security model and Proof-Carrying Code.
+  - Security ideas (e.g., information-flow analysis) reappear as type analyses.
 
 -> Fundamental definitions + results + techniques.
 
@@ -121,15 +132,15 @@ tags:
 - Techniques to prove safety of languages that include it.
 - Implementation issues: Design and analysis of typechecking algorithms.
 
-**Some of the author’s suggested books**:
+**Some of the author's suggested books**:
 
 - "Essentials of programming languages" by Friedman, Wand, and Haynes (2001).
 - "Programming Language Pragmatics" by Scott (1999).
 
 ## Quick Revision questions
 
-:::details What are the three application areas TAPL targets?
-Software engineering, language design and high-performance compiler implementation, and security.
+:::details What are the four application areas TAPL targets?
+Software engineering, language design, high-performance compiler implementation, and security.
 :::
 
 :::details Who are the two main intended audiences?
