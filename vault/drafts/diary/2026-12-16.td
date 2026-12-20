@@ -17,7 +17,7 @@ But you know what? One thing I'm more sick of is my team at work. The leader is 
 
 He let AI do all the product planning, his PRDs are barely illegible & he also let AI implement everything and make us review them. And now, others, although also using AI, spend more efforts to write documentation and proofread and all, he has the audacity to (after review the documentation with AI) mock us: "Did AI write this?".
 
-I'm sick of these lack of self-reflection and awareness at work. The code was shit because he was the one popping it all out.
+I'm sick of these lack of self-reflection and awareness at work.
 
 Ok... sorry diary for letting all of these out on you. But that makes me wonder, can I stand another year with this team? Maybe I'll be registering for a military job next year.
 
