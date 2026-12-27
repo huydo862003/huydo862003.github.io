@@ -54,8 +54,8 @@
       }
     }
   },
-  "study": {
-    "source": "typerighter/src/client/theme-default/components/custom/deck-set/TdStudy.vue",
+  "flashcard-study": {
+    "source": "typerighter/src/client/theme-default/components/custom/deck-set/TdFlashcardStudy.vue",
     "props": {
       "deckName": {
         "schema": {
@@ -152,6 +152,15 @@
           ]
         },
         "description": "Informative (rows with excerpt/tags/time) or dense (multi-column links)"
+      },
+      "showReview": {
+        "schema": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "description": "Show the \"Review all\" button to open the glossary study overlay"
       }
     }
   },
@@ -174,6 +183,9 @@
         "description": "Whether to show tags"
       }
     }
+  },
+  "glossary-study": {
+    "source": "typerighter/src/client/theme-default/components/custom/glossary/TdGlossaryStudy.vue"
   },
   "grid": {
     "source": "typerighter/src/client/theme-default/components/custom/grid/TdGrid.vue",
