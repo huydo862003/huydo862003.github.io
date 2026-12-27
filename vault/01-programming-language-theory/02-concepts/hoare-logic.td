@@ -12,6 +12,4 @@ tags:
   - 'semantics'
 ---
 
-A formal system for reasoning about program correctness using triples {P} C {Q} (precondition, command, postcondition) to specify and verify imperative programs.
-
-A ${fref("/01-programming-language-theory/02-concepts/formal-system.td")} for reasoning about program correctness using triples `\{P\} C \{Q\}` (precondition, command, postcondition) to specify and verify imperative programs.
+⭐ ***(logic, program analysis, proof/reason technique, semantics, formal system)*** A ${fref("/01-programming-language-theory/02-concepts/formal-system.td")} for reasoning about program correctness using triples `\{P\} C \{Q\}` (precondition, command, postcondition) to specify and verify imperative programs.

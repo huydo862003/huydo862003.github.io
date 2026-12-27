@@ -9,4 +9,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A term of the form: $t_1\ t_2$, in which $t_1$ is a ${fref("/01-programming-language-theory/02-concepts/lambda-abstraction.td")} and $t_2$ is any term.
+⭐ ***(lambda calculus, syntax & grammar)*** A term of the form: $t_1\ t_2$, in which $t_1$ is a ${fref("/01-programming-language-theory/02-concepts/lambda-abstraction.td")} and $t_2$ is any term.

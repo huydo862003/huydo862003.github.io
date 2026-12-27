@@ -8,4 +8,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-The variable declared in a function definition that receive values when called - placeholders in the function signature.
+⭐ ***(language feature/design, syntax & grammar)*** The variable declared in a function definition that receive values when called - placeholders in the function signature.

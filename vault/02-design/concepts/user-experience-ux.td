@@ -7,4 +7,4 @@ tags:
   - 'UI UX'
 ---
 
-The holistic quality of a user's entire interaction with a product, encompassing how intuitive, efficient, and satisfying the journey feels to the user rather than just how the ${fref("/02-design/concepts/user-interface-ui.td")} looks.
+⭐ ***(UI UX)*** The holistic quality of a user's entire interaction with a product, encompassing how intuitive, efficient, and satisfying the journey feels to the user rather than just how the ${fref("/02-design/concepts/user-interface-ui.td")} looks.

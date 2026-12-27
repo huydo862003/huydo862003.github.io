@@ -8,4 +8,4 @@ tags:
   - 'design psychology'
 ---
 
-A door with confusing usability features and signs, named after Don Norman.
+⭐ ***(design antipattern, design psychology)*** A door with confusing usability features and signs, named after Don Norman.

@@ -10,4 +10,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A variable that ranges over data values (e.g., integers, booleans, records) - as opposed to ${fref("/01-programming-language-theory/02-concepts/higher-order-function.td")} variables which can hold functions or other computational entities.
+⭐ ***(language feature/design, semantics, syntax & grammar)*** A variable that ranges over data values (e.g., integers, booleans, records) - as opposed to ${fref("/01-programming-language-theory/02-concepts/higher-order-function.td")} variables which can hold functions or other computational entities.

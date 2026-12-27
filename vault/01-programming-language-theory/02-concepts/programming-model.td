@@ -8,6 +8,4 @@ tags:
   - 'programming paradigm'
 ---
 
-A conceptual framework defining how computations are structured and executed (like shared memory, ${fref("/01-programming-language-theory/02-concepts/message-passing.td")}, or ${fref("/01-programming-language-theory/02-concepts/map-reduce.td")}), abstracting over hardware details.
-
-A **conceptual framework** defining how computations are structured and executed (like shared memory, message passing, or map-reduce), abstracting over hardware details.
+⭐ ***(programming paradigm, data structure & algorithm)*** A **conceptual framework** defining how computations are structured and executed (like shared memory, message passing, or map-reduce), abstracting over hardware details.

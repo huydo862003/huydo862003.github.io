@@ -3,7 +3,11 @@ _type: PltConcept
 _label: 'Pure untyped lambda calculus church numeral'
 journey: fref("/01-programming-language-theory/index.td")
 status: 'learning'
+tags:
+  - 'lambda calculus'
+  - 'semantics'
 ---
+⭐ ***(lambda calculus, semantics)*** The Church numeral encoding of natural numbers in pure untyped lambda calculus: $\bar{n} = \lambda f.\ \lambda x.\ f^n\ x$, representing $n$ as $n$-fold function application.
 
 $$
 \begin{array}{l r c l}

@@ -8,4 +8,4 @@ tags:
   - 'set theory & relation'
 ---
 
-Definition: $\mathcal{P}(S) = \{ s\ |\ s \subseteq S \}$ .
+⭐ ***(set theory & relation)*** Definition: $\mathcal{P}(S) = \{ s\ |\ s \subseteq S \}$ .

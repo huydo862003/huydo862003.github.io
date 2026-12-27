@@ -3,8 +3,12 @@ _type: PltConcept
 _label: 'Inductive definition term'
 journey: fref("/01-programming-language-theory/index.td")
 status: 'learning'
+tags:
+  - 'formal system'
+  - 'logic'
+  - 'lambda calculus'
+  - 'syntax & grammar'
 ---
+⭐ ***(formal system, logic)*** An ${fref("/01-programming-language-theory/02-concepts/inductive-definition.td")} used to specify the set of well-formed terms: base cases give atomic terms; recursive cases build compound terms from sub-terms.
 
-A **definition technique** that specifies a set or type by its base cases and rules for building new elements from existing ones.
-
-A definition technique that specifies a set as the strongest set that is closed under a set of rules to derive membership of its elements.
+⭐ ***(lambda calculus, syntax & grammar)*** A ${fref("/01-programming-language-theory/02-concepts/term.td")} set defined inductively: variables as base cases, and compound terms (abstractions, applications) built by inference rules over smaller terms.

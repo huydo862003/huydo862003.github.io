@@ -1,6 +1,6 @@
 ---
 _type: PltFlashcard
-_label: "What's the difference between a judgment and a judgment form?"
+_label: 'What\'s the difference between a judgment and a judgment form?'
 concepts:
   - fref("/01-programming-language-theory/02-concepts/curry-y-combinator.td")
   - fref("/01-programming-language-theory/02-concepts/z-combinator.td")

@@ -3,7 +3,11 @@ _type: PltConcept
 _label: 'Curry y combinator z combinator'
 journey: fref("/01-programming-language-theory/index.td")
 status: 'learning'
+tags:
+  - 'lambda calculus'
+  - 'semantics'
 ---
+⭐ ***(lambda calculus, semantics)*** A fixed-point combinator $\text{fix} = \lambda f.(\lambda x. f\ (x\ x))\ (\lambda x. f\ (x\ x))$ that satisfies $\text{fix}\ g = g\ (\text{fix}\ g)$, enabling recursion in the pure lambda calculus; the Z combinator is the call-by-value variant.
 
 $$
 \text{fix} = \lambda f.\ (\lambda x.\ f\ (x\ x))\ (\lambda x.\ f (x\ x))

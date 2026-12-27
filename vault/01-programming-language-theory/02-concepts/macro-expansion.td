@@ -11,4 +11,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A compile-time code transformation where macro invocations are replaced by their expanded definitions, enabling ${fref("/01-programming-language-theory/02-concepts/syntactic-abstraction.td")} and code generation before regular compilation.
+⭐ ***(compiler implementation, language feature/design, metaprogramming/self-reflection, syntax & grammar)*** A compile-time code transformation where macro invocations are replaced by their expanded definitions, enabling ${fref("/01-programming-language-theory/02-concepts/syntactic-abstraction.td")} and code generation before regular compilation.

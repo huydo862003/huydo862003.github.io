@@ -7,4 +7,4 @@ tags:
   - 'design psychology'
 ---
 
-The study of mental illness.
+⭐ ***(design psychology)*** The study of mental illness.

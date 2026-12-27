@@ -8,7 +8,7 @@ tags:
   - 'syntax & grammar'
 ---
 
-holds. It asserts that if it is false that $A$ is false, then $A$ is true.
+⭐ ***(logic, syntax & grammar)*** holds. It asserts that if it is false that $A$ is false, then $A$ is true.
 
 $$
 \neg\neg A \to A

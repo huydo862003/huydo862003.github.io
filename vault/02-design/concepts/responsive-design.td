@@ -8,4 +8,4 @@ tags:
   - 'UI UX'
 ---
 
-A design approach that ensures an interface adapts fluidly to different screen sizes, orientations, and resolutions.
+⭐ ***(design pattern, UI/UX)*** A design approach that ensures an interface adapts fluidly to different screen sizes, orientations, and resolutions.

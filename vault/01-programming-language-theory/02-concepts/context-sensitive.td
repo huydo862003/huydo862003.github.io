@@ -9,6 +9,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A grammar where production rules can depend on surrounding symbols (context) - type systems handle this level; e.g., \"variable must be declared before use\" requires checking context of the usage site.
-
-A grammar where production rules can depend on **surrounding symbols** (context) - type systems handle this level; e.g., "variable must be declared before use" requires checking context of the usage site.
+⭐ ***(linguistics, syntax & grammar, computation theory)*** A grammar where production rules can depend on **surrounding symbols** (context) - type systems handle this level; e.g., "variable must be declared before use" requires checking context of the usage site.

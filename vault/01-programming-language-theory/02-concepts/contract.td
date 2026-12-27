@@ -10,7 +10,7 @@ tags:
   - 'type theory'
 ---
 
-Problem: When typed code is called from untyped code, the type checker can't guarantee arguments will have correct types - untyped code has no static checking.
+⭐ ***(language feature/design, runtime, semantics, type theory)*** Problem: When typed code is called from untyped code, the type checker can't guarantee arguments will have correct types - untyped code has no static checking.
 
 - Racket example
 

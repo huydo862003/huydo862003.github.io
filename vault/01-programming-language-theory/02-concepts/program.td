@@ -9,4 +9,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-The start symbol representing a complete, well-formed unit of code - the top-level nonterminal from which all valid programs are derived.
+⭐ ***(language feature/design, syntax & grammar)*** The start symbol representing a complete, well-formed unit of code - the top-level nonterminal from which all valid programs are derived.

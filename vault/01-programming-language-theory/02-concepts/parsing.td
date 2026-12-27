@@ -9,10 +9,6 @@ tags:
   - 'syntax & grammar'
 ---
 
-::: info
-(Compiler implementation) The process of converting Concrete/Surface syntax into [Abstract syntax tree (AST)](/plt/concepts/abstract-syntax-tree-ast)s.
-:::
+⭐ ***(compiler implementation)*** The process of converting Concrete/Surface syntax into [Abstract syntax tree (AST)](/plt/concepts/abstract-syntax-tree-ast)s.
 
-::: info
-(Syntax & Grammar, Linguistics) The process of converting a text into the terms of a Context-free grammar.
-:::
+⭐ ***(syntax & grammar, linguistics)*** The process of converting a text into the terms of a Context-free grammar.

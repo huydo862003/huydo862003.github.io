@@ -8,4 +8,4 @@ tags:
   - 'semantics'
 ---
 
-The property of a language written in which every program always terminates.
+⭐ ***(language feature/design, semantics)*** The property of a language written in which every program always terminates.

@@ -7,4 +7,4 @@ tags:
   - 'set theory & relation'
 ---
 
-An ${fref("/01-programming-language-theory/02-concepts/n-place-relation.td")} where $n = 2$.
+⭐ ***(set theory & relation)*** An ${fref("/01-programming-language-theory/02-concepts/n-place-relation.td")} where $n = 2$.

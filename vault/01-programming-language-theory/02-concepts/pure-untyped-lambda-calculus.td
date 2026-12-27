@@ -12,6 +12,8 @@ tags:
   - 'type theory'
 ---
 
+⭐ ***(formal system, lambda calculus, semantics, syntax & grammar, type theory)*** The minimal Turing-complete calculus with three term forms: variables $x$, abstractions $\lambda x.\ t$, and applications $t\ t$ - with no types, encoding all computable functions via higher-order functions.
+
 $$
 \begin{array}{l r c l}
 \textbf{term} \\

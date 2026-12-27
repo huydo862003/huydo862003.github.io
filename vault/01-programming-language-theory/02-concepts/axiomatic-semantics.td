@@ -10,4 +10,4 @@ tags:
   - 'semantics'
 ---
 
-A style of semantics that defines a language based on its proof rules/laws, rather than how it runs or what mathematical objects it denotes.
+⭐ ***(formal system, lambda calculus, semantics)*** A style of semantics that defines a language based on its proof rules/laws, rather than how it runs or what mathematical objects it denotes.

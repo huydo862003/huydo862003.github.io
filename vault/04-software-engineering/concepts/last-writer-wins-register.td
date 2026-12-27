@@ -9,7 +9,7 @@ tags:
   - 'collaboration'
 ---
 
-A CRDT that holds a single value. On conflict, the most recent write wins.
+⭐ ***(collaboration)*** A CRDT that holds a single value. On conflict, the most recent write wins.
 
 ## How It Works
 

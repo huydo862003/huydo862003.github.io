@@ -11,6 +11,4 @@ tags:
   - 'type theory'
 ---
 
-A type system feature where a variable's type changes based on control flow - after if (x != null), the type of x narrows from T | null to T.
-
-A type system feature where a variable's type **changes** based on control flow - after `if (x != null)`, the type of `x` narrows from `T | null` to `T`.
+⭐ ***(program analysis, runtime, semantics, type theory, language feature/design)*** A type system feature where a variable's type **changes** based on control flow - after `if (x != null)`, the type of `x` narrows from `T | null` to `T`.

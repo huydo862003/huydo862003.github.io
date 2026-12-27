@@ -8,6 +8,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A concrete encoding of abstract data (e.g., the numeral 5 can be represented as \"101\", S(S(S(S(S O)))), or 0x05).
-
-A **concrete encoding** of abstract data (e.g., the numeral `5` can be represented as `"101"`, `S(S(S(S(S O))))`, or `0x05`).
+⭐ ***(syntax & grammar)*** A **concrete encoding** of abstract data (e.g., the numeral `5` can be represented as `"101"`, `S(S(S(S(S O))))`, or `0x05`).

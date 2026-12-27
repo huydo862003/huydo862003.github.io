@@ -8,4 +8,4 @@ tags:
   - 'set theory & relation'
 ---
 
-An ${fref("/01-programming-language-theory/02-concepts/equivalence.td")} relation that is preserved under a specific operation. That is, assume a congruence $\mathcal{C}$ and an operation $p$, we have $a\ \mathcal{C}\ b \iff p(a)\ \mathcal{C}\ p(b)$.
+⭐ ***(set theory & relation)*** An ${fref("/01-programming-language-theory/02-concepts/equivalence.td")} relation that is preserved under a specific operation. That is, assume a congruence $\mathcal{C}$ and an operation $p$, we have $a\ \mathcal{C}\ b \iff p(a)\ \mathcal{C}\ p(b)$.

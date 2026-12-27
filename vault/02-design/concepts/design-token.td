@@ -7,6 +7,4 @@ tags:
   - 'design system'
 ---
 
-::: info
-(Design ops) A nickname for a design decision.
-:::
+⭐ ***(design system)*** A nickname for a design decision.

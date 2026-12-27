@@ -7,4 +7,4 @@ tags:
   - 'set theory & relation'
 ---
 
-Given $n$ sets $X_1, X_2, ..., X_n$, the subset of the Cartesian product $X_1 \times X_2 \times ... \times X_n$.
+⭐ ***(set theory & relation)*** Given $n$ sets $X_1, X_2, ..., X_n$, the subset of the Cartesian product $X_1 \times X_2 \times ... \times X_n$.

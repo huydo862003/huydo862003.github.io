@@ -8,4 +8,4 @@ tags:
   - 'set theory & relation'
 ---
 
-A finite composition of rules, starting with ${fref("/01-programming-language-theory/02-concepts/axiom.td")}s and ending with a desired ${fref("/01-programming-language-theory/02-concepts/judgment.td")}.
+⭐ ***(logic, set theory & relation)*** A finite composition of rules, starting with ${fref("/01-programming-language-theory/02-concepts/axiom.td")}s and ending with a desired ${fref("/01-programming-language-theory/02-concepts/judgment.td")}.

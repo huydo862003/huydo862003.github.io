@@ -10,4 +10,4 @@ tags:
   - 'type theory'
 ---
 
-The foundational typed lambda calculus where each ${fref("/01-programming-language-theory/02-concepts/lambda-abstraction.td")} explicitly annotates its parameter with a type, providing a basis for more advanced type systems while guaranteeing termination.
+⭐ ***(lambda calculus, semantics, syntax & grammar, type theory)*** The foundational typed lambda calculus where each ${fref("/01-programming-language-theory/02-concepts/lambda-abstraction.td")} explicitly annotates its parameter with a type, providing a basis for more advanced type systems while guaranteeing termination.

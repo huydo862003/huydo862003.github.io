@@ -5,11 +5,9 @@ journey: fref("/01-programming-language-theory/index.td")
 status: 'mastered'
 tags:
   - 'semantics'
-tags:
-  - 'semantics'
 ---
 
-In pure lambda calculus, this strategy is defined by the following rules:
+⭐ ***(semantics)*** In pure lambda calculus, this strategy is defined by the following rules:
 
 - $(\lambda x.\ t_1)\ t_2 \to [x \mapsto t_2]\, t_1$
 - $\displaystyle \frac{t_1 \to t_1'}{t_1\ t_2 \to t_1'\ t_2} \quad (t_1 \text{ is not a } \lambda)$

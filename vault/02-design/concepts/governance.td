@@ -7,4 +7,4 @@ tags:
   - 'design ops'
 ---
 
-The set of established protocols, roles, and review processes that control how a ${fref("/02-design/concepts/design-system.td")} is maintained, updated, and evolved to prevent chaos.
+⭐ ***(design ops)*** The set of established protocols, roles, and review processes that control how a ${fref("/02-design/concepts/design-system.td")} is maintained, updated, and evolved to prevent chaos.

@@ -10,4 +10,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A term that cannot be evaluated further.
+⭐ ***(lambda calculus, semantics, syntax & grammar)*** A term that cannot be evaluated further.

@@ -7,12 +7,6 @@ tags:
   - 'computation theory'
   - 'formal system'
   - 'logic'
-tags:
-  - 'computation theory'
-  - 'formal system'
-  - 'logic'
 ---
 
-Tools: Rocq (formerly Coq)
-
-- (Formal system, Logic, Computation theory) A **type theory** combining ${fref("/01-programming-language-theory/02-concepts/dependent-type.td")}s, ${fref("/01-programming-language-theory/02-concepts/inductive-type.td")}s, and a hierarchy of universes, serving as the theoretical foundation of ${fref("/01-programming-language-theory/02-concepts/coq.td")}.
+⭐ ***(formal system, logic, computation theory)*** A **type theory** combining ${fref("/01-programming-language-theory/02-concepts/dependent-type.td")}s, ${fref("/01-programming-language-theory/02-concepts/inductive-type.td")}s, and a hierarchy of universes, serving as the theoretical foundation of ${fref("/01-programming-language-theory/02-concepts/coq.td")}.

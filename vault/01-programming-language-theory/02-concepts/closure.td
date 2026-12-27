@@ -10,6 +10,4 @@ tags:
   - 'set theory & relation'
 ---
 
-::: info
-(Language feature/design, Semantics) A function value that remembers its surrounding ${fref("/01-programming-language-theory/02-concepts/environment.td")}.
-:::
+⭐ ***(language feature/design, semantics, set theory & relation)*** A function value that remembers its surrounding ${fref("/01-programming-language-theory/02-concepts/environment.td")}.

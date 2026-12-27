@@ -7,7 +7,7 @@ tags:
   - 'collaboration'
 ---
 
-A collection of data structures designed for replication across multiple computers in a distributed system.
+⭐ ***(collaboration)*** A collection of data structures designed for replication across multiple computers in a distributed system.
 
 ## Properties
 
@@ -34,4 +34,4 @@ A collection of data structures designed for replication across multiple compute
 
 ## Practical Insight
 
-Even in a client-server setup, CRDTs are worth studying. They build intuition for creating correct systems. You can then relax requirements based on your needs (as Figma did).
+⭐ ***(collaboration)*** Even in a client-server setup, CRDTs are worth studying. They build intuition for creating correct systems. You can then relax requirements based on your needs (as Figma did).

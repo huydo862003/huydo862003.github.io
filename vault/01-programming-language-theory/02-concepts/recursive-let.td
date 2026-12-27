@@ -9,6 +9,8 @@ tags:
   - 'syntax & grammar'
 ---
 
+⭐ ***(language feature/design, syntax & grammar)*** A let form (e.g. `letrec` in Scheme) where the bound name is in scope within its own definition, enabling recursive and mutually recursive function definitions in a single binding block.
+
 ```scheme
 (letrec ([fact (lambda (n)
                  (if (= n 0) 1 (* n (fact (- n 1)))))])

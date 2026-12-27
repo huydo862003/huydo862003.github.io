@@ -8,4 +8,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A Syntactic category that classifies [Abstract syntax tree (AST)](/plt/concepts/abstract-syntax-tree-ast)s. Roughly a type for ASTs.
+⭐ ***(syntax & grammar)*** A Syntactic category that classifies [Abstract syntax tree (AST)](/plt/concepts/abstract-syntax-tree-ast)s. Roughly a type for ASTs.

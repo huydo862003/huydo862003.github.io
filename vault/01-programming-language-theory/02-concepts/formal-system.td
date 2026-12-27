@@ -5,10 +5,6 @@ journey: fref("/01-programming-language-theory/index.td")
 status: 'learning'
 tags:
   - 'formal system'
-tags:
-  - 'formal system'
 ---
 
-A mathematical framework consisting of a syntax for forming statements, axioms taken as given, and inference rules for deriving new statements from existing ones.
-
-A **mathematical framework** consisting of a syntax for forming statements, ${fref("/01-programming-language-theory/02-concepts/axiom.td")}s taken as given, and ${fref("/01-programming-language-theory/02-concepts/inference-rule.td")}s for deriving new statements from existing ones.
+⭐ ***(formal system)*** A **mathematical framework** consisting of a syntax for forming statements, ${fref("/01-programming-language-theory/02-concepts/axiom.td")}s taken as given, and ${fref("/01-programming-language-theory/02-concepts/inference-rule.td")}s for deriving new statements from existing ones.

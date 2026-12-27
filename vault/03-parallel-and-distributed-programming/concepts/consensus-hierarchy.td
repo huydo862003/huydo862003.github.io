@@ -9,4 +9,4 @@ depends_on:
   - fref("/03-parallel-and-distributed-programming/concepts/herlihy-hierarchy.td")
 ---
 
-Another name for Herlihy's hierarchy: The ranking of synchronization primitives by their consensus number, showing which primitives can solve consensus (and thus implement any concurrent object wait-free) for how many processes.
+⭐ ***(parallel programming)*** Another name for Herlihy's hierarchy: The ranking of synchronization primitives by their consensus number, showing which primitives can solve consensus (and thus implement any concurrent object wait-free) for how many processes.

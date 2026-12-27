@@ -6,9 +6,6 @@ status: 'learning'
 tags:
   - 'logic'
   - 'semantics'
-tags:
-  - 'logic'
-  - 'semantics'
 ---
 
-A rule specifying how evaluation propagates into subterms, allowing reduction within a syntactic context while preserving the outer structure.
+⭐ ***(logic, semantics)*** A rule specifying how evaluation propagates into subterms, allowing reduction within a syntactic context while preserving the outer structure.

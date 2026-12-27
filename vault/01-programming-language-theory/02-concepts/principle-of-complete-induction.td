@@ -10,4 +10,4 @@ tags:
   - 'set theory & relation'
 ---
 
-A proof technique where the inductive step assumes the property holds for all predecessors (not just the immediate one), deriving the property for the current element.
+⭐ ***(order & lattice theory, proof/reason technique, set theory & relation)*** A proof technique where the inductive step assumes the property holds for all predecessors (not just the immediate one), deriving the property for the current element.

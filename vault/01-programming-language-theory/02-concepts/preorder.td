@@ -8,4 +8,4 @@ tags:
   - 'set theory & relation'
 ---
 
-A ${fref("/01-programming-language-theory/02-concepts/binary-relation.td")} that is ${fref("/01-programming-language-theory/02-concepts/reflexive.td")} and ${fref("/01-programming-language-theory/02-concepts/transitive.td")}.
+⭐ ***(set theory & relation)*** A ${fref("/01-programming-language-theory/02-concepts/binary-relation.td")} that is ${fref("/01-programming-language-theory/02-concepts/reflexive.td")} and ${fref("/01-programming-language-theory/02-concepts/transitive.td")}.

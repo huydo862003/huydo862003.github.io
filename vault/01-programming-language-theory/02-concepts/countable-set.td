@@ -8,4 +8,4 @@ tags:
   - 'set theory & relation'
 ---
 
-A set that is either finite, or is infinite and there exists a bijection from itself into $\mathbb{N}$.
+⭐ ***(set theory & relation)*** A set that is either finite, or is infinite and there exists a bijection from itself into $\mathbb{N}$.

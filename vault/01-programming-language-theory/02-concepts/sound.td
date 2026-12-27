@@ -9,4 +9,4 @@ tags:
   - 'set theory & relation'
 ---
 
-The adjective form of ${fref("/01-programming-language-theory/02-concepts/soundness.td")}.
+⭐ ***(formal system, logic, set theory & relation)*** The adjective form of ${fref("/01-programming-language-theory/02-concepts/soundness.td")}.

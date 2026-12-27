@@ -7,7 +7,7 @@ tags:
   - 'collaboration'
 ---
 
-A concurrency strategy where no lock is held between read and write. The client reads a value, modifies it locally, and writes it back with a version check. If the version changed, the write is rejected.
+⭐ ***(collaboration)*** A concurrency strategy where no lock is held between read and write. The client reads a value, modifies it locally, and writes it back with a version check. If the version changed, the write is rejected.
 
 ## The Pattern
 

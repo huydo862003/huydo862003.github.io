@@ -1,12 +1,13 @@
 ---
 _type: SoftEngConcept
+_label: 'Recursive query'
 journey: fref("/04-software-engineering/index.td")
 status: 'learning'
 tags:
   - 'database'
 ---
 
-A recursive query uses SQL's `WITH RECURSIVE` to traverse hierarchical or graph-structured data within the DB, without fetching rows into application code.
+⭐ ***(database)*** A recursive query uses SQL's `WITH RECURSIVE` to traverse hierarchical or graph-structured data within the DB, without fetching rows into application code.
 
 ```sql
 WITH RECURSIVE reachable AS (
@@ -24,4 +25,4 @@ SELECT id FROM reachable;
 - The recursive case joins the result so far back against the edge table to expand one more hop.
 - The DB repeats until no new rows are added (fixed point).
 
-This is equivalent to computing transitive closure on-the-fly. It avoids storing the closure explicitly, but costs a full graph traversal on every `READ`.
+⭐ ***(database)*** This is equivalent to computing transitive closure on-the-fly. It avoids storing the closure explicitly, but costs a full graph traversal on every `READ`.

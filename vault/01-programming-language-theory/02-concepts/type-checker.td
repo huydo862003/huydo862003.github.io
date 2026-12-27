@@ -6,9 +6,6 @@ status: 'mastered'
 tags:
   - 'compiler implementation'
   - 'type theory'
-tags:
-  - 'compiler implementation'
-  - 'type theory'
 ---
 
-A program or algorithm that verifies type correctness by analyzing program text and ensuring expressions conform to typing rules before execution.
+⭐ ***(compiler implementation, type theory)*** A program or algorithm that verifies type correctness by analyzing program text and ensuring expressions conform to typing rules before execution.

@@ -5,8 +5,6 @@ journey: fref("/01-programming-language-theory/index.td")
 status: 'mastered'
 tags:
   - 'logic'
-tags:
-  - 'logic'
 ---
 
-Synonymous with ${fref("/01-programming-language-theory/02-concepts/judgment.td")}.
+⭐ ***(logic)*** Synonymous with ${fref("/01-programming-language-theory/02-concepts/judgment.td")}.

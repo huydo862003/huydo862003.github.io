@@ -9,6 +9,4 @@ tags:
   - 'type theory'
 ---
 
-Synonym for ${fref("/01-programming-language-theory/02-concepts/sum-type.td")} - "union" because it combines variants, "tagged" because each variant has an explicit ${fref("/01-programming-language-theory/02-concepts/constructor-tag.td")} distinguishing it (unlike untagged ${fref("/01-programming-language-theory/02-concepts/union-type.td")} types).
-
-Synonym for Sum type - "union" because it combines variants, "tagged" because each variant has an explicit Constructor tag distinguishing it (unlike **untagged** Union type types).
+⭐ ***(programming paradigm, type theory, language feature/design)*** Synonym for Sum type - "union" because it combines variants, "tagged" because each variant has an explicit Constructor tag distinguishing it (unlike **untagged** Union type types).

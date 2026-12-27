@@ -9,4 +9,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-The fundamental operation of applying a function to an argument.
+⭐ ***(language feature/design, syntax & grammar)*** The fundamental operation of applying a function to an argument.

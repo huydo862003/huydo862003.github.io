@@ -9,4 +9,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A minimal formal language capturing the essential features of a paradigm or language, used to study semantics and prove properties without the complexity of full-scale syntax.
+⭐ ***(formal system, linguistics, syntax & grammar)*** A minimal formal language capturing the essential features of a paradigm or language, used to study semantics and prove properties without the complexity of full-scale syntax.

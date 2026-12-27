@@ -6,11 +6,6 @@ status: 'mastered'
 tags:
   - 'formal system'
   - 'type theory'
-tags:
-  - 'formal system'
-  - 'type theory'
 ---
 
-A ${fref("/01-programming-language-theory/02-concepts/formal-system.td")} where every term has a type, providing a foundation for mathematics and programming through the ${fref("/01-programming-language-theory/02-concepts/curry-howard-correspondence.td")} between proofs and programs.
-
-A **formal system** where every term has a type, providing a foundation for mathematics and programming through the correspondence between proofs and programs.
+⭐ ***(type theory, formal system)*** A **formal system** where every term has a type, providing a foundation for mathematics and programming through the correspondence between proofs and programs.

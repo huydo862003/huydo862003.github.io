@@ -8,4 +8,4 @@ tags:
   - 'logic'
 ---
 
-A specific substitution of the rule's ${fref("/01-programming-language-theory/02-concepts/metavariable.td")}s with concrete terms, yielding a particular ${fref("/01-programming-language-theory/02-concepts/derivation.td")} step.
+⭐ ***(logic)*** A specific substitution of the rule's ${fref("/01-programming-language-theory/02-concepts/metavariable.td")}s with concrete terms, yielding a particular ${fref("/01-programming-language-theory/02-concepts/derivation.td")} step.

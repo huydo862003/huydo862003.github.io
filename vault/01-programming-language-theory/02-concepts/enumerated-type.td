@@ -10,6 +10,4 @@ tags:
   - 'type theory'
 ---
 
-A data type that defines a fixed set of named values (like enum Color { Red, Green, Blue }), enabling type-safe representation of discrete choices.
-
-A **data type** that defines a fixed set of named values (like `enum Color { Red, Green, Blue }`), enabling type-safe representation of discrete choices.
+⭐ ***(programming paradigm, type theory, language feature/design)*** A **data type** that defines a fixed set of named values (like `enum Color { Red, Green, Blue }`), enabling type-safe representation of discrete choices.

@@ -9,6 +9,4 @@ tags:
   - 'type theory'
 ---
 
-A type identified by its name - two types are equal only if they have the same declared name, regardless of structure.
-
-A type identified by its **name** - two types are equal only if they have the same declared name, regardless of structure.
+⭐ ***(semantics, type theory, language feature/design)*** A type identified by its **name** - two types are equal only if they have the same declared name, regardless of structure.

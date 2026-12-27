@@ -6,10 +6,9 @@ status: 'learning'
 tags:
   - 'lambda calculus'
   - 'semantics'
-tags:
-  - 'lambda calculus'
-  - 'semantics'
 ---
+
+⭐ ***(lambda calculus, semantics)*** The lambda-calculus encoding of ordered pairs: $\text{pair} = \lambda f.\ \lambda s.\ \lambda t.\ t\ f\ s$, with $\text{fst}$ and $\text{snd}$ projecting by applying to $\text{tru}$ and $\text{fls}$ respectively.
 
 Encoding:
 

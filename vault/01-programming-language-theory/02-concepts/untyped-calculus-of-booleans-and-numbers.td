@@ -11,6 +11,8 @@ tags:
   - 'syntax & grammar'
 ---
 
+⭐ ***(formal system, lambda calculus, semantics, syntax & grammar)*** A minimal calculus extending the pure lambda calculus with boolean constants ($\text{tru}$, $\text{fls}$), natural number arithmetic, and conditionals - used to study evaluation and type safety.
+
 $$
 \begin{array}{l r c l}
 \textbf{term} \\
@@ -32,7 +34,6 @@ v & ::= & & \text{tru} \\
 \textbf{evaluation} \\
 \text{if}\ \text{tru}\ \text{then}\ t_1\ \text{else}\ t_2\ \to \ t_1 \\ \\
 \text{if}\ \text{fls}\ \text{then}\ t_1\ \text{else}\ t_2\ \to \ t_2 \\ \\
-$$
 \dfrac{t_0 \to t_0'}{\text{if}\ t_0 \ \text{then}\ t_1\ \text{else}\ t_2 \to \text{if}\ t_0' \ \text{then}\ t_1\ \text{else}\ t_2 } \\ \\
 \dfrac{t \to t'}{\text{succ}\ t \to \text{succ}\ t'} \\ \\
 \dfrac{t \to t'}{\text{pred}\ t \to \text{pred}\ t'} \\ \\
@@ -42,5 +43,4 @@ $$
 \text{iszero}\ (\text{succ}\ nv) \to \text{fls} \\ \\
 \dfrac{t \to t'}{\text{iszero}\ t \to \text{iszero}\ t'}
 \end{array}
-$$
 $$

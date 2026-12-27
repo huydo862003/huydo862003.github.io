@@ -8,11 +8,6 @@ tags:
   - 'program analysis'
   - 'programming paradigm'
   - 'semantics'
-tags:
-  - 'design principle'
-  - 'program analysis'
-  - 'programming paradigm'
-  - 'semantics'
 ---
 
-The property of a function or computation that has no side effects and always returns the same output for the same input, making it referentially transparent.
+⭐ ***(design principle, program analysis, programming paradigm, semantics)*** The property of a function or computation that has no side effects and always returns the same output for the same input, making it referentially transparent.

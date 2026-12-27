@@ -11,4 +11,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-[Rocq] A [tactic modifier](/programming-language-theory/02-concepts/tactic-modifier) in Rocq:(/programming-language-theory/02-concepts/rocq) that destructures [hypothesis](/programming-language-theory/02-concepts/hypothesis)es as they're introduced (like `intros [x y]` to unpack a pair or `intros [H|H]` for a disjunction).
+⭐ ***(formal system, language feature/design, proof/reason technique, semantics, syntax & grammar)*** [Rocq] A [tactic modifier](/programming-language-theory/02-concepts/tactic-modifier) in Rocq:(/programming-language-theory/02-concepts/rocq) that destructures [hypothesis](/programming-language-theory/02-concepts/hypothesis)es as they're introduced (like `intros [x y]` to unpack a pair or `intros [H|H]` for a disjunction).

@@ -9,4 +9,4 @@ tags:
   - 'programming paradigm'
 ---
 
-A multi-entrypoint ${fref("/01-programming-language-theory/02-concepts/closure.td")} that can be accessed using ${fref("/01-programming-language-theory/02-concepts/message-passing.td")}.
+⭐ ***(language feature/design, programming paradigm)*** A multi-entrypoint ${fref("/01-programming-language-theory/02-concepts/closure.td")} that can be accessed using ${fref("/01-programming-language-theory/02-concepts/message-passing.td")}.

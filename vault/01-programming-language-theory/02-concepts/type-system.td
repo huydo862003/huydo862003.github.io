@@ -9,4 +9,4 @@ tags:
   - 'type theory'
 ---
 
-A tractable syntactic method for proving the absence of certain program behaviors by classifying phrases according to the kinds of values they compute.
+⭐ ***(formal system, type theory)*** A tractable syntactic method for proving the absence of certain program behaviors by classifying phrases according to the kinds of values they compute.

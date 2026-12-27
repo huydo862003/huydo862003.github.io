@@ -9,7 +9,7 @@ tags:
   - 'syntax & grammar'
 ---
 
-(define-syntax-rule (or a b) (if a a b))
+⭐ ***(language feature/design, metaprogramming/self-reflection, syntax & grammar)*** (define-syntax-rule (or a b) (if a a b))
 
 ```scheme
 (define-syntax-rule (or a b) (if a a b))

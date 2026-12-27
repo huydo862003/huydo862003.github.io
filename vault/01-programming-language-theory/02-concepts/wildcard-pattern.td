@@ -8,6 +8,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A ${fref("/01-programming-language-theory/02-concepts/pattern.td")} (usually written `_`) that matches any value without binding it to a name, useful for ignoring irrelevant cases in ${fref("/01-programming-language-theory/02-concepts/pattern-matching.td")}.
-
-A Pattern (usually written `_`) that matches any value without binding it to a name, useful for ignoring irrelevant cases in pattern matching.
+⭐ ***(syntax & grammar, language feature/design)*** A Pattern (usually written `_`) that matches any value without binding it to a name, useful for ignoring irrelevant cases in pattern matching.

@@ -9,7 +9,7 @@ tags:
   - 'syntax & grammar'
 ---
 
-; Local binding - x only exists inside the let
+⭐ ***(language feature/design, syntax & grammar)*** ; Local binding - x only exists inside the let
 
 ```scheme
 ; Local binding - x only exists inside the let

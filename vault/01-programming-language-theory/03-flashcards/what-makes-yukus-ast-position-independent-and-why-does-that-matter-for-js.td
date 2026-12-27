@@ -1,6 +1,6 @@
 ---
 _type: PltFlashcard
-_label: "What makes Yuku's AST position-independent and why does that matter for JS?"
+_label: 'What makes Yuku\'s AST position-independent and why does that matter for JS?'
 concepts:
   - fref("/01-programming-language-theory/02-concepts/abstract-syntax-tree-ast.td")
   - fref("/01-programming-language-theory/02-concepts/parsing.td")

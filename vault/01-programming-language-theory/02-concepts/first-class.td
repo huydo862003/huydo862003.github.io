@@ -9,6 +9,8 @@ tags:
   - 'syntax & grammar'
 ---
 
+⭐ ***(language feature/design, semantics, syntax & grammar)*** The property of a value that it can be stored in a variable, passed as an argument, returned from a function, created at runtime, and embedded in data structures without restriction.
+
 - Can be stored in variables.
 - Passed as arguments.
 - Returned from functions.

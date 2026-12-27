@@ -7,4 +7,4 @@ tags:
   - 'set theory & relation'
 ---
 
-A property of a function specifying the set of values it produces as outputs.
+⭐ ***(set theory & relation)*** A property of a function specifying the set of values it produces as outputs.

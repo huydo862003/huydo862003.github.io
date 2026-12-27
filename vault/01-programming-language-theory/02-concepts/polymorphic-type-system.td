@@ -9,6 +9,4 @@ tags:
   - 'type theory'
 ---
 
-A type system that allows types to contain variables (like List<T>, $\forall$ a. a $\to$ a), enabling one definition to work across many types through type abstraction.
-
-A type system that allows types to contain variables (like `List<T>`, `∀a. a -> a`), enabling one definition to work across many types through type abstraction.
+⭐ ***(programming paradigm, type theory, language feature/design)*** A type system that allows types to contain variables (like `List<T>`, `∀a. a -> a`), enabling one definition to work across many types through type abstraction.

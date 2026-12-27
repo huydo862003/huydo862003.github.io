@@ -10,6 +10,4 @@ tags:
   - 'proof/reason technique'
 ---
 
-Tools: Rocq (formerly Coq)
-
-- (Logic, Proof/Reason technique, Formal system) A **tool** that helps users construct and verify formal proofs, combining human guidance with automated checking (like Rocq, Lean, Isabelle).
+⭐ ***(logic, proof/reason technique, formal system)*** A **tool** that helps users construct and verify formal proofs, combining human guidance with automated checking (like Rocq, Lean, Isabelle).

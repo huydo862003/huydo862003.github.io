@@ -7,4 +7,4 @@ tags:
   - 'set theory & relation'
 ---
 
-A property of a ${fref("/01-programming-language-theory/02-concepts/binary-relation.td")} $R$ such that if $t\ R\ s$ and $s\ R\ t$ then $s = t$, for every $t$, $s$ $\in T$.
+⭐ ***(set theory & relation)*** A property of a ${fref("/01-programming-language-theory/02-concepts/binary-relation.td")} $R$ such that if $t\ R\ s$ and $s\ R\ t$ then $s = t$, for every $t$, $s$ $\in T$.

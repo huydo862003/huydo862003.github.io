@@ -9,6 +9,4 @@ tags:
   - 'type theory'
 ---
 
-A placeholder (e.g., $T$, $U$, $\alpha$) representing an unknown or generic type - gets instantiated to a concrete type during type checking or remains polymorphic.
-
-A **placeholder** (e.g., $T$, $U$, $\alpha$) representing an unknown or generic type - gets instantiated to a concrete type during type checking or remains polymorphic.
+⭐ ***(syntax & grammar, type theory, language feature/design)*** A **placeholder** (e.g., $T$, $U$, $\alpha$) representing an unknown or generic type - gets instantiated to a concrete type during type checking or remains polymorphic.

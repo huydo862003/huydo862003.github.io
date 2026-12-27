@@ -3,8 +3,11 @@ _type: PltConcept
 _label: 'Inductive definition judgment form'
 journey: fref("/01-programming-language-theory/index.td")
 status: 'learning'
+tags:
+  - 'formal system'
+  - 'logic'
+  - 'set theory & relation'
 ---
+⭐ ***(formal system, logic)*** An ${fref("/01-programming-language-theory/02-concepts/inductive-definition.td")} used to specify a ${fref("/01-programming-language-theory/02-concepts/judgment-form.td")}: each rule either directly asserts a base judgment (axiom) or derives a new judgment from existing ones.
 
-A **definition technique** that specifies a set or type by its base cases and rules for building new elements from existing ones.
-
-A definition technique that specifies a set as the strongest set that is closed under a set of rules to derive membership of its elements.
+⭐ ***(set theory & relation, logic)*** A ${fref("/01-programming-language-theory/02-concepts/judgment-form.td")} defined as the smallest relation closed under a given set of inference rules.

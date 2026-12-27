@@ -8,6 +8,4 @@ tags:
   - 'semantics'
 ---
 
-A value that evaluates as false in a boolean context despite not being literally false (like 0, null, \"\", or undefined in dynamic languages).
-
-A **value** that evaluates as false in a boolean context despite not being literally `false` (like `0`, `null`, `""`, or `undefined` in dynamic languages).
+⭐ ***(semantics, language feature/design)*** A **value** that evaluates as false in a boolean context despite not being literally `false` (like `0`, `null`, `""`, or `undefined` in dynamic languages).

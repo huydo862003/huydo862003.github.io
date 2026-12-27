@@ -7,4 +7,4 @@ tags:
   - 'design ops'
 ---
 
-The specific workflow phase where designers deliver finalized specifications, assets, and redlines to developers for implementation.
+⭐ ***(design ops)*** The specific workflow phase where designers deliver finalized specifications, assets, and redlines to developers for implementation.

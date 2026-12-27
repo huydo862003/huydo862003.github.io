@@ -6,10 +6,9 @@ status: 'learning'
 tags:
   - 'lambda calculus'
   - 'semantics'
-tags:
-  - 'lambda calculus'
-  - 'semantics'
 ---
+
+⭐ ***(lambda calculus, semantics)*** A term built using a ${fref("/01-programming-language-theory/02-concepts/fixed-point-combinator.td")} to define a recursive function without explicit recursion in the lambda calculus.
 
 Example:
 

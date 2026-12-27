@@ -7,12 +7,6 @@ tags:
   - 'design principle'
   - 'programming paradigm'
   - 'semantics'
-tags:
-  - 'design principle'
-  - 'programming paradigm'
-  - 'semantics'
 ---
 
-A design principle for OO inheritance stating that subtypes must preserve behavioral contracts of supertypes, ensuring code using parent class works correctly with any child class - preventing bugs fr
-
-A design principle for OO ${fref("/01-programming-language-theory/02-concepts/inheritance.td")} stating that subtypes must **preserve behavioral contracts** of supertypes, ensuring code using parent class works correctly with any child class - preventing bugs from unsafe substitution.
+⭐ ***(programming paradigm, semantics, design principle)*** A design principle for OO ${fref("/01-programming-language-theory/02-concepts/inheritance.td")} stating that subtypes must **preserve behavioral contracts** of supertypes, ensuring code using parent class works correctly with any child class - preventing bugs from unsafe substitution.

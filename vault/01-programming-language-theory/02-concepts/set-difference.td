@@ -7,4 +7,4 @@ tags:
   - 'set theory & relation'
 ---
 
-Definition: $R - Q = \{x \ | \ x \in R \land \ x \notin Q \}$.
+⭐ ***(set theory & relation)*** Definition: $R - Q = \{x \ | \ x \in R \land \ x \notin Q \}$.

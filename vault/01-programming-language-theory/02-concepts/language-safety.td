@@ -9,14 +9,8 @@ tags:
   - 'runtime'
 ---
 
-::: info
-(Language feature/design, Runtime) According to Types and programming languages, from the view of portability, a language whose behavior can be entirely determined by its programmer's manual, that is, it is not subject to the internals of the specific machine it runs on.
-:::
+⭐ ***(language feature/design, runtime)*** According to Types and programming languages, from the view of portability, a language whose behavior can be entirely determined by its programmer's manual, that is, it is not subject to the internals of the specific machine it runs on.
 
-::: info
-(Language feature/design, Runtime) According to "Type system" [Luca Cardelli, 1996], a language with no [untrapped runtime error](/programming-language-theory/02-concepts/untrapped-runtime-error) at runtime.
-:::
+⭐ ***(language feature/design, runtime)*** According to "Type system" [Luca Cardelli, 1996], a language with no [untrapped runtime error](/programming-language-theory/02-concepts/untrapped-runtime-error) at runtime.
 
-::: info
-(Language feature/design, Runtime) According to Programming languages: Application and Interpretation, a language with [partiality](/programming-language-theory/02-concepts/partiality) operations and reported safety violations.
-:::
+⭐ ***(language feature/design, runtime)*** According to Programming languages: Application and Interpretation, a language with [partiality](/programming-language-theory/02-concepts/partiality) operations and reported safety violations.

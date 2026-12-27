@@ -8,4 +8,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-Synonymous with syntactic ${fref("/01-programming-language-theory/02-concepts/constant.td")}.
+⭐ ***(language feature/design, syntax & grammar)*** Synonymous with syntactic ${fref("/01-programming-language-theory/02-concepts/constant.td")}.

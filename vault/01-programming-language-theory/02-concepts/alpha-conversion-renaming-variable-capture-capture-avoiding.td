@@ -3,6 +3,9 @@ _type: PltConcept
 _label: 'Alpha conversion renaming variable capture capture avoiding'
 journey: fref("/01-programming-language-theory/index.td")
 status: 'learning'
+tags:
+  - 'lambda calculus'
+  - 'semantics'
 ---
 
 Example:
@@ -17,7 +20,7 @@ $$
 [x \to y]\lambda y.\ x = \lambda y.\ \ y
 $$
 
-So, a function that was always returning a constant $x$ becomes an identity function.
+⭐ ***(lambda calculus, semantics)*** So, a function that was always returning a constant $x$ becomes an identity function.
 
 With alpha-conversion, we can correctly perform a substitution:
 

@@ -8,4 +8,4 @@ tags:
   - 'semantics'
 ---
 
-The act of modifying a value in place at a memory location, rather than producing a new value - introducing ${fref("/01-programming-language-theory/02-concepts/state.td")} changes that depend on evaluation order and complicating equational reasoning.
+⭐ ***(language feature/design, semantics)*** The act of modifying a value in place at a memory location, rather than producing a new value - introducing ${fref("/01-programming-language-theory/02-concepts/state.td")} changes that depend on evaluation order and complicating equational reasoning.

@@ -10,6 +10,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-::: info
-(Semantics, Syntax & Grammar, Language feature/design) A syntactic construct that evaluates to a value, as opposed to a ${fref("/01-programming-language-theory/02-concepts/statement.td")}.
-:::
+⭐ ***(semantics, syntax & grammar, language feature/design, lambda calculus)*** A syntactic construct that evaluates to a value, as opposed to a ${fref("/01-programming-language-theory/02-concepts/statement.td")}.

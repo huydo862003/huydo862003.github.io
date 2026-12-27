@@ -9,4 +9,4 @@ tags:
   - 'type theory'
 ---
 
-A type whose definition reference itself.
+⭐ ***(language feature/design, type theory)*** A type whose definition reference itself.

@@ -8,4 +8,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-Synonymous with [Abstract syntax tree (AST)](/plt/concepts/abstract-syntax-tree-ast).
+⭐ ***(compiler implementation, syntax & grammar)*** Synonymous with [Abstract syntax tree (AST)](/plt/concepts/abstract-syntax-tree-ast).

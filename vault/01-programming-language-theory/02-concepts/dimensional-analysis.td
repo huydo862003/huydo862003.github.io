@@ -7,10 +7,6 @@ tags:
   - 'other mathematics'
   - 'program analysis'
   - 'type theory'
-tags:
-  - 'other mathematics'
-  - 'program analysis'
-  - 'type theory'
 ---
 
-A static verification technique that encodes domain-specific properties (e.g., physical units, array bounds, indices) into types, ensuring operations respect these invariants by detecting mismatches at compile time rather than runtime.
+⭐ ***(other mathematics, program analysis, type theory)*** A static verification technique that encodes domain-specific properties (e.g., physical units, array bounds, indices) into types, ensuring operations respect these invariants by detecting mismatches at compile time rather than runtime.

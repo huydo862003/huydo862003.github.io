@@ -3,8 +3,9 @@ _type: PltConcept
 _label: 'Big step natural operational semantics small step'
 journey: fref("/01-programming-language-theory/index.td")
 status: 'learning'
+tags:
+  - 'formal system'
+  - 'semantics'
 ---
 
-A style of semantic which defines evaluation via ${fref("/01-programming-language-theory/02-concepts/evaluation-statement-judgement.td")} of the form $t \\Downarrow v$, relating a term directly to its final value in a single derivation rather than through int
-
-A style of semantic which defines evaluation via Evaluation statement/judgement of the form $t \Downarrow v$, relating a term directly to its final value in a single derivation rather than through intermediate steps.
+⭐ ***(formal system, semantics)*** A style of semantic which defines evaluation via ${fref("/01-programming-language-theory/02-concepts/evaluation-statement-judgement.td")} of the form $t \Downarrow v$, relating a term directly to its final value in a single derivation rather than through intermediate steps.

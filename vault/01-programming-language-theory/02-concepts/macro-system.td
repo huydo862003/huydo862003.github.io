@@ -11,4 +11,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A language facility that provides programmable syntax transformations through ${fref("/01-programming-language-theory/02-concepts/macro.td")}s, enabling users to define new syntactic forms that expand into existing language constructs at compile time.
+⭐ ***(language feature/design, metaprogramming/self-reflection, programming paradigm, syntax & grammar)*** A language facility that provides programmable syntax transformations through ${fref("/01-programming-language-theory/02-concepts/macro.td")}s, enabling users to define new syntactic forms that expand into existing language constructs at compile time.

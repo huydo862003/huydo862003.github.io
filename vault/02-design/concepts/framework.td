@@ -8,6 +8,4 @@ tags:
   - 'frontend technology'
 ---
 
-::: info
-(Design tool, Frontend technology) A pre-written package of code (HTML/CSS/JS) that provides ready-made UI components to speed up development.
-:::
+⭐ ***(design tool, frontend technology)*** A pre-written package of code (HTML/CSS/JS) that provides ready-made UI components to speed up development.

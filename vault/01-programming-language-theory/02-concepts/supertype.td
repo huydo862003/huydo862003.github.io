@@ -9,4 +9,4 @@ tags:
   - 'type theory'
 ---
 
-If $X$ is a ${fref("/01-programming-language-theory/02-concepts/subtype.td")} of $Y$ then $Y$ is a supertype of $X$.
+⭐ ***(semantics, set theory & relation, type theory)*** If $X$ is a ${fref("/01-programming-language-theory/02-concepts/subtype.td")} of $Y$ then $Y$ is a supertype of $X$.

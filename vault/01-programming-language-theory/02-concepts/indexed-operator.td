@@ -7,4 +7,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A family of operators $o$ indexed by symbols $u$, so that $o[u]$ is an operator when $u$ is an available symbol.
+⭐ ***(syntax & grammar)*** A family of operators $o$ indexed by symbols $u$, so that $o[u]$ is an operator when $u$ is an available symbol.

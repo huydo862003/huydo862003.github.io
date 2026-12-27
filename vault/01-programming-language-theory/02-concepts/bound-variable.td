@@ -8,4 +8,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A variable bound by an enclosing $\lambda$.
+⭐ ***(lambda calculus, syntax & grammar)*** A variable bound by an enclosing $\lambda$.

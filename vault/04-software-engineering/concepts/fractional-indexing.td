@@ -7,7 +7,7 @@ tags:
   - 'collaboration'
 ---
 
-A technique for maintaining ordered lists in distributed systems without reindexing.
+⭐ ***(collaboration)*** A technique for maintaining ordered lists in distributed systems without reindexing.
 
 ## How It Works
 

@@ -8,4 +8,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A ${fref("/01-programming-language-theory/02-concepts/lambda-term.td")} with no ${fref("/01-programming-language-theory/02-concepts/free-variable.td")}.
+⭐ ***(lambda calculus, syntax & grammar)*** A ${fref("/01-programming-language-theory/02-concepts/lambda-term.td")} with no ${fref("/01-programming-language-theory/02-concepts/free-variable.td")}.

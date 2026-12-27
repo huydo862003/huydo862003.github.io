@@ -9,4 +9,4 @@ tags:
   - 'runtime'
 ---
 
-A language or runtime mechanism that handles allocation and deallocation of memory without explicit programmer intervention - encompassing techniques like ${fref("/01-programming-language-theory/02-concepts/garbage-collection.td")}, reference counting, and ownership systems.
+⭐ ***(language feature/design, runtime)*** A language or runtime mechanism that handles allocation and deallocation of memory without explicit programmer intervention - encompassing techniques like ${fref("/01-programming-language-theory/02-concepts/garbage-collection.td")}, reference counting, and ownership systems.

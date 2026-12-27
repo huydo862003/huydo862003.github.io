@@ -3,7 +3,11 @@ _type: PltConcept
 _label: 'Pure untyped lambda calculus pair encoding'
 journey: fref("/01-programming-language-theory/index.td")
 status: 'learning'
+tags:
+  - 'lambda calculus'
+  - 'semantics'
 ---
+⭐ ***(lambda calculus, semantics)*** The Church encoding of pairs in pure untyped lambda calculus: $\text{pair} = \lambda f.\ \lambda s.\ \lambda b.\ b\ f\ s$, with $\text{fst} = \lambda p.\ p\ \text{tru}$ and $\text{snd} = \lambda p.\ p\ \text{fls}$.
 
 $$
 \begin{array}{l r c l}

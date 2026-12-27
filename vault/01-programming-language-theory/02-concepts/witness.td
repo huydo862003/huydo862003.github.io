@@ -5,8 +5,6 @@ journey: fref("/01-programming-language-theory/index.td")
 status: 'mastered'
 tags:
   - 'logic'
-tags:
-  - 'logic'
 ---
 
-A specific object that satisfies an existential claim, for example, a concrete value $t$ for $\exists x., P(x)$ such that $P(t)$ holds.
+⭐ ***(logic)*** A specific object that satisfies an existential claim, for example, a concrete value $t$ for $\exists x., P(x)$ such that $P(t)$ holds.

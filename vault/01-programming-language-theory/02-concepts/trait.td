@@ -10,4 +10,4 @@ tags:
   - 'type theory'
 ---
 
-This is different from Rust's trait!
+⭐ ***(language feature/design, programming paradigm, type theory)*** This is different from Rust's trait!

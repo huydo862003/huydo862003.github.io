@@ -9,4 +9,4 @@ tags:
   - 'design system'
 ---
 
-A reusable, standardized interface element-not a one-off, unique implementation-that operates by encapsulating code, style, and behavior into a single package to ensure ${fref("/02-design/concepts/consistency.td")} and efficiency across a product.
+⭐ ***(design system)*** A reusable, standardized interface element-not a one-off, unique implementation-that operates by encapsulating code, style, and behavior into a single package to ensure ${fref("/02-design/concepts/consistency.td")} and efficiency across a product.

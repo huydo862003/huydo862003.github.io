@@ -7,7 +7,7 @@ tags:
   - 'collaboration'
 ---
 
-A technique for resolving conflicts in collaborative text editing. Defines operations through offsets in text (insert at position N, delete at position M). A central server transforms concurrent operations against each other so both can be applied.
+⭐ ***(collaboration)*** A technique for resolving conflicts in collaborative text editing. Defines operations through offsets in text (insert at position N, delete at position M). A central server transforms concurrent operations against each other so both can be applied.
 
 ## How It Works
 

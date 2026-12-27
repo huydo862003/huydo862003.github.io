@@ -18,4 +18,4 @@ $$
 \displaystyle\frac{\mathcal{P}(a_1)\ \dots\ \mathcal{P}(a_k)}{\mathcal{P}(a)}
 $$
 
-In this case, the ${fref("/01-programming-language-theory/02-concepts/instance-of-the-judgment-form.td")} $\mathcal{P}(a)$ is the **inductive conclusion**.
+⭐ ***(logic, set theory & relation)*** In this case, the ${fref("/01-programming-language-theory/02-concepts/instance-of-the-judgment-form.td")} $\mathcal{P}(a)$ is the **inductive conclusion**.

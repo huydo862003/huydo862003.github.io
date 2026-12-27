@@ -9,4 +9,4 @@ tags:
   - 'set theory & relation'
 ---
 
-The ${fref("/01-programming-language-theory/02-concepts/reflexive-closure.td")} and ${fref("/01-programming-language-theory/02-concepts/transitive-closure.td")} of the ${fref("/01-programming-language-theory/02-concepts/one-step-evaluation-relation.td")}. The relation is often denoted as $\to^*$.
+⭐ ***(lambda calculus, semantics, set theory & relation)*** The ${fref("/01-programming-language-theory/02-concepts/reflexive-closure.td")} and ${fref("/01-programming-language-theory/02-concepts/transitive-closure.td")} of the ${fref("/01-programming-language-theory/02-concepts/one-step-evaluation-relation.td")}. The relation is often denoted as $\to^*$.

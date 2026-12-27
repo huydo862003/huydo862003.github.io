@@ -8,4 +8,4 @@ tags:
   - 'other mathematics'
 ---
 
-The study of mathematical systems themselves using mathematical methods - analyzing properties like consistency, completeness, and decidability of formal theories.
+⭐ ***(other mathematics)*** The study of mathematical systems themselves using mathematical methods - analyzing properties like consistency, completeness, and decidability of formal theories.

@@ -9,6 +9,8 @@ tags:
   - 'syntax & grammar'
 ---
 
+⭐ ***(language feature/design, syntax & grammar)*** A let form (e.g. `let*` in Scheme) where each binding is in scope for all subsequent bindings in the same block, allowing later bindings to refer to earlier ones.
+
 ```scheme
 (let* ([x 1]
        [y (+ x 1)]   ; sees x bound to 1

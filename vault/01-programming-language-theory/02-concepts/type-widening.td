@@ -9,4 +9,4 @@ tags:
   - 'type theory'
 ---
 
-Analogy: Think of types as sets, then type widening means to widen a set (${fref("/01-programming-language-theory/02-concepts/subtype.td")} -> ${fref("/01-programming-language-theory/02-concepts/supertype.td")}).
+⭐ ***(language feature/design, semantics, type theory)*** Analogy: Think of types as sets, then type widening means to widen a set (${fref("/01-programming-language-theory/02-concepts/subtype.td")} -> ${fref("/01-programming-language-theory/02-concepts/supertype.td")}).

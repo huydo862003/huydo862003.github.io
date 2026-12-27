@@ -8,4 +8,4 @@ tags:
   - 'UI UX'
 ---
 
-The practice of designing and coding interfaces to be usable by people with a wide range of auditory, motor, cognitive, and visual disabilities.
+⭐ ***(accessibility, UI UX)*** The practice of designing and coding interfaces to be usable by people with a wide range of auditory, motor, cognitive, and visual disabilities.

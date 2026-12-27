@@ -1,6 +1,6 @@
 ---
 _type: PltFlashcard
-_label: "What is a redex or reducible expression in Church's terminology?"
+_label: 'What is a redex or reducible expression in Church\'s terminology?'
 concepts:
   - fref("/01-programming-language-theory/02-concepts/beta-redex-reducible-expression.td")
 books:

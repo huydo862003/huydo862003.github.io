@@ -9,4 +9,4 @@ tags:
   - 'semantics'
 ---
 
-A specification of which ${fref("/01-programming-language-theory/02-concepts/beta-redex-reducible-expression.td")} to reduce and in what order, determining how terms are evaluated (e.g., ${fref("/01-programming-language-theory/02-concepts/call-by-value.td")}, ${fref("/01-programming-language-theory/02-concepts/call-by-name.td")}, ${fref("/01-programming-language-theory/02-concepts/normal-order.td")}).
+⭐ ***(language feature/design, semantics)*** A specification of which ${fref("/01-programming-language-theory/02-concepts/beta-redex-reducible-expression.td")} to reduce and in what order, determining how terms are evaluated (e.g., ${fref("/01-programming-language-theory/02-concepts/call-by-value.td")}, ${fref("/01-programming-language-theory/02-concepts/call-by-name.td")}, ${fref("/01-programming-language-theory/02-concepts/normal-order.td")}).

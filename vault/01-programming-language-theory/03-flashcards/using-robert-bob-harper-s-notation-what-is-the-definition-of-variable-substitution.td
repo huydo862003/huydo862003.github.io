@@ -1,6 +1,6 @@
 ---
 _type: PltFlashcard
-_label: "Using Robert (Bob) Harper's notation, what is the definition of variable substit"
+_label: 'Using Robert (Bob) Harper\'s notation, what is the definition of variable substit'
 concepts:
   - fref("/01-programming-language-theory/02-concepts/capture-avoiding-substitution.td")
 tags:

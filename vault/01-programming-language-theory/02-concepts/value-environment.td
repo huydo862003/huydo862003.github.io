@@ -6,11 +6,6 @@ status: 'mastered'
 tags:
   - 'runtime'
   - 'semantics'
-tags:
-  - 'runtime'
-  - 'semantics'
 ---
 
-A mapping from variable names to runtime values used during interpretation.
-
-A mapping from variable names to **runtime values** used during interpretation.
+⭐ ***(semantics, runtime)*** A mapping from variable names to **runtime values** used during interpretation.

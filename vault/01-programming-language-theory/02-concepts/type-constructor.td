@@ -8,6 +8,4 @@ tags:
   - 'type theory'
 ---
 
-A function at the type level that builds new types from existing ones, such as List, Array, or the arrow constructor ($\\to$) that constructs function types.
-
-A function at the type level that builds new types from existing ones, such as `List`, `Array`, or the arrow constructor ($\to$) that constructs function types.
+⭐ ***(type theory, language feature/design)*** A function at the type level that builds new types from existing ones, such as `List`, `Array`, or the arrow constructor ($\to$) that constructs function types.

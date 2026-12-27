@@ -9,6 +9,4 @@ tags:
   - 'type theory'
 ---
 
-A type defined by its shape (fields, methods, signatures) rather than its name - two types are equal if they have the same structure.
-
-A type defined by its **shape** (fields, methods, signatures) rather than its name - two types are equal if they have the same structure.
+⭐ ***(semantics, type theory, language feature/design)*** A type defined by its **shape** (fields, methods, signatures) rather than its name - two types are equal if they have the same structure.

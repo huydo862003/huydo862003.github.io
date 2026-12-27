@@ -8,6 +8,8 @@ tags:
   - 'programming paradigm'
 ---
 
+⭐ ***(programming paradigm)*** An encapsulation pattern using closures: an object is a dispatch function that takes a message name and returns the corresponding operation, with its state captured in the enclosing `let` bindings.
+
 ```scheme
 (define o
 	(let ([prop1 (...)]

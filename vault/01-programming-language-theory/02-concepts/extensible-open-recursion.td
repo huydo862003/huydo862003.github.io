@@ -9,4 +9,4 @@ tags:
   - 'programming paradigm'
 ---
 
-When utilizing the ${fref("/01-programming-language-theory/02-concepts/class-pattern.td")} to define classes with method calls referencing other methods, a recursion pattern that allows method references to be resolved at call site.
+⭐ ***(design principle, language feature/design, programming paradigm)*** When utilizing the ${fref("/01-programming-language-theory/02-concepts/class-pattern.td")} to define classes with method calls referencing other methods, a recursion pattern that allows method references to be resolved at call site.

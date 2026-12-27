@@ -9,8 +9,6 @@ tags:
   - 'semantics'
 ---
 
-Tools: Rocq (formerly Coq)
+⭐ ***(semantics, lambda calculus)*** Church's encoding of numbers used in ${fref("/01-programming-language-theory/02-concepts/pure-untyped-lambda-calculus.td")}.
 
-- (Semantics, Lambda calculus) Church's encoding of numbers used in ${fref("/01-programming-language-theory/02-concepts/pure-untyped-lambda-calculus.td")}.
-
-Encoding: $c_n = \lambda a.\ \lambda z.\ \underbrace{a\ (a\ (\cdots (a}_{n}\ z)\cdots))$.
+⭐ ***(semantics)*** Encoding: $c_n = \lambda a.\ \lambda z.\ \underbrace{a\ (a\ (\cdots (a}_{n}\ z)\cdots))$.

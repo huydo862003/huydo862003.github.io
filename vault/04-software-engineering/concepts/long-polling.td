@@ -7,7 +7,7 @@ tags:
   - 'networking'
 ---
 
-An HTTP technique where the server holds an open connection until it has new data to send.
+⭐ ***(networking)*** An HTTP technique where the server holds an open connection until it has new data to send.
 
 ## How It Works
 

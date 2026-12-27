@@ -6,9 +6,6 @@ status: 'mastered'
 tags:
   - 'lambda calculus'
   - 'semantics'
-tags:
-  - 'lambda calculus'
-  - 'semantics'
 ---
 
-A desirable property of a ${fref("/01-programming-language-theory/02-concepts/lambda-calculus.td")} where every value is in ${fref("/01-programming-language-theory/02-concepts/normal-form.td")}. This property must hold in all system.
+⭐ ***(lambda calculus, semantics)*** A desirable property of a ${fref("/01-programming-language-theory/02-concepts/lambda-calculus.td")} where every value is in ${fref("/01-programming-language-theory/02-concepts/normal-form.td")}. This property must hold in all system.

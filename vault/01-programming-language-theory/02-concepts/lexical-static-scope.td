@@ -9,4 +9,4 @@ tags:
   - 'semantics'
 ---
 
-A ${fref("/01-programming-language-theory/02-concepts/binding.td")} resolution strategy where a variable's binding is determined by its textual position in the source code - the enclosing ${fref("/01-programming-language-theory/02-concepts/scope.td")} at the point of definition, not the call site at runtime.
+⭐ ***(language feature/design, semantics)*** A ${fref("/01-programming-language-theory/02-concepts/binding.td")} resolution strategy where a variable's binding is determined by its textual position in the source code - the enclosing ${fref("/01-programming-language-theory/02-concepts/scope.td")} at the point of definition, not the call site at runtime.

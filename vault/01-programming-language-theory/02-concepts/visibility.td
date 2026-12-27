@@ -3,7 +3,11 @@ _type: PltConcept
 _label: 'Visibility'
 journey: fref("/01-programming-language-theory/index.td")
 status: 'learning'
+tags:
+  - 'language feature/design'
+  - 'semantics'
 ---
+⭐ ***(language feature/design, semantics)*** The accessibility of an identifier (variable, method, constant) from a given point in the program, governed by scope rules and access modifiers (public, private, protected).
 
 Owner: Huy Đỗ Nguyễn An
 Category: Book walkthrough, Ruby

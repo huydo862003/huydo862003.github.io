@@ -1,6 +1,6 @@
 ---
 _type: PltFlashcard
-_label: "How does Yuku's scratch buffer pattern avoid per-block allocation?"
+_label: 'How does Yuku\'s scratch buffer pattern avoid per-block allocation?'
 concepts:
   - fref("/01-programming-language-theory/02-concepts/parsing.td")
   - fref("/01-programming-language-theory/02-concepts/arena.td")

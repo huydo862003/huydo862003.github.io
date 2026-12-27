@@ -10,6 +10,4 @@ tags:
   - 'type theory'
 ---
 
-The ${fref("/01-programming-language-theory/02-concepts/type-system.td")} mechanism that defines and enforces when substitution is allowed between types.
-
-The ${fref("/01-programming-language-theory/02-concepts/type-system.td")} mechanism that defines and enforces **when substitution is allowed** between types.
+⭐ ***(programming paradigm, semantics, type theory, language feature/design)*** The ${fref("/01-programming-language-theory/02-concepts/type-system.td")} mechanism that defines and enforces **when substitution is allowed** between types.

@@ -9,7 +9,7 @@ tags:
   - 'database'
 ---
 
-A PostgreSQL column type that stores raw bytes inline in a table row. The equivalent of MySQL's BLOB.
+⭐ ***(database)*** A PostgreSQL column type that stores raw bytes inline in a table row. The equivalent of MySQL's BLOB.
 
 ## Properties
 

@@ -7,4 +7,4 @@ tags:
   - 'language feature/design'
 ---
 
-A dialect of Lisp, based on Racket, but with ${fref("/01-programming-language-theory/02-concepts/type-system.td")} resembling that of ML.
+⭐ ***(language feature/design)*** A dialect of Lisp, based on Racket, but with ${fref("/01-programming-language-theory/02-concepts/type-system.td")} resembling that of ML.

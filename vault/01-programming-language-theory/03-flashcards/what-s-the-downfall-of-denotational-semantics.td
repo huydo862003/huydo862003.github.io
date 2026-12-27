@@ -1,6 +1,6 @@
 ---
 _type: PltFlashcard
-_label: "What's the downfall of denotational semantics?"
+_label: 'What\'s the downfall of denotational semantics?'
 concepts:
   - fref("/01-programming-language-theory/02-concepts/denotational-semantics.td")
 tags:

@@ -7,4 +7,4 @@ tags:
   - 'set theory & relation'
 ---
 
-Example: $\mathbb{Q} = \{\displaystyle \frac{p}{q}\ |\ p \in \mathbb{Z} \land q \in \mathbb{Z} \land q \neq 0 \}$.
+⭐ ***(set theory & relation)*** Example: $\mathbb{Q} = \{\displaystyle \frac{p}{q}\ |\ p \in \mathbb{Z} \land q \in \mathbb{Z} \land q \neq 0 \}$.

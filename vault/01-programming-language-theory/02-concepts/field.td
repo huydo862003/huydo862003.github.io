@@ -8,4 +8,4 @@ tags:
   - 'programming paradigm'
 ---
 
-A named data member of a class or object that stores part of the object's state, accessed via dot notation or accessor methods.
+⭐ ***(language feature/design, programming paradigm)*** A named data member of a class or object that stores part of the object's state, accessed via dot notation or accessor methods.

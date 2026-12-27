@@ -9,6 +9,4 @@ tags:
   - 'type theory'
 ---
 
-A type system where ${fref("/01-programming-language-theory/02-concepts/type-compatibility.td")} is determined by explicit declarations (class names, inheritance hierarchy), not structure - class A and class B are different even if identical in shape.
-
-A type system where Type compatibility is determined by **explicit declarations** (class names, inheritance hierarchy), not structure - `class A` and `class B` are different even if identical in shape.
+⭐ ***(semantics, type theory, language feature/design)*** A type system where Type compatibility is determined by **explicit declarations** (class names, inheritance hierarchy), not structure - `class A` and `class B` are different even if identical in shape.

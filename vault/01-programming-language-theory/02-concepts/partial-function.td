@@ -7,4 +7,4 @@ tags:
   - 'set theory & relation'
 ---
 
-A ${fref("/01-programming-language-theory/02-concepts/binary-relation.td")} $R$ such that if $s\ R\ t_1$ and $s\ R\ t_2$ then $t_1 = t_2$.
+⭐ ***(set theory & relation)*** A ${fref("/01-programming-language-theory/02-concepts/binary-relation.td")} $R$ such that if $s\ R\ t_1$ and $s\ R\ t_2$ then $t_1 = t_2$.

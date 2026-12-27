@@ -8,4 +8,4 @@ tags:
   - 'semantics'
 ---
 
-A variable declared within a ${fref("/01-programming-language-theory/02-concepts/block.td")} or function whose ${fref("/01-programming-language-theory/02-concepts/scope.td")} and ${fref("/01-programming-language-theory/02-concepts/lifetime.td")} are limited to that region - inaccessible from outside and typically deallocated when the block exits.
+⭐ ***(language feature/design, semantics)*** A variable declared within a ${fref("/01-programming-language-theory/02-concepts/block.td")} or function whose ${fref("/01-programming-language-theory/02-concepts/scope.td")} and ${fref("/01-programming-language-theory/02-concepts/lifetime.td")} are limited to that region - inaccessible from outside and typically deallocated when the block exits.

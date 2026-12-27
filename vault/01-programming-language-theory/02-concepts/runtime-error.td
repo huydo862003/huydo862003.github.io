@@ -7,12 +7,6 @@ tags:
   - 'lambda calculus'
   - 'runtime'
   - 'semantics'
-tags:
-  - 'lambda calculus'
-  - 'runtime'
-  - 'semantics'
 ---
 
-::: info
-(Runtime) An error that happens at runtime.
-:::
+⭐ ***(runtime, lambda calculus, semantics)*** An error that happens at runtime.

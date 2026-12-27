@@ -10,4 +10,4 @@ tags:
   - 'semantics'
 ---
 
-An association between a name and an entity (value, location, type, function, etc.) within a given scope.
+⭐ ***(language feature/design, runtime, semantics)*** An association between a name and an entity (value, location, type, function, etc.) within a given scope.

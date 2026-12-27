@@ -7,7 +7,7 @@ tags:
   - 'architecture'
 ---
 
-A storage approach where files have a flat name (e.g. `folder/subfolder/file.txt`) with no actual directory objects. Directory structure is derived by splitting the name on a delimiter (usually `/`).
+⭐ ***(architecture)*** A storage approach where files have a flat name (e.g. `folder/subfolder/file.txt`) with no actual directory objects. Directory structure is derived by splitting the name on a delimiter (usually `/`).
 
 ## How It Works
 

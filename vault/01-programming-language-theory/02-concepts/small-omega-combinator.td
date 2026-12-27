@@ -8,4 +8,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A ${fref("/01-programming-language-theory/02-concepts/combinator.td")} defined as $\omega = \lambda x.\ x\ x$, useful in many patterns, such as ${fref("/01-programming-language-theory/02-concepts/extensible-open-recursion.td")}.
+⭐ ***(lambda calculus, syntax & grammar)*** A ${fref("/01-programming-language-theory/02-concepts/combinator.td")} defined as $\omega = \lambda x.\ x\ x$, useful in many patterns, such as ${fref("/01-programming-language-theory/02-concepts/extensible-open-recursion.td")}.

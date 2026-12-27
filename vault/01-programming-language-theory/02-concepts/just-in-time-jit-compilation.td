@@ -9,4 +9,4 @@ tags:
   - 'runtime'
 ---
 
-An ${fref("/01-programming-language-theory/02-concepts/evaluator.td")} that starts out as an ${fref("/01-programming-language-theory/02-concepts/interpreter.td")} but includes a monitor to detect, compile and utilize compiled hot code.
+⭐ ***(compiler implementation, runtime)*** An ${fref("/01-programming-language-theory/02-concepts/evaluator.td")} that starts out as an ${fref("/01-programming-language-theory/02-concepts/interpreter.td")} but includes a monitor to detect, compile and utilize compiled hot code.

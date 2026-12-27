@@ -10,4 +10,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A property of an ${fref("/01-programming-language-theory/02-concepts/evaluation-statement-judgement.td")} that it can be derived using the evaluation rules in the calculus.
+⭐ ***(linguistics, logic, set theory & relation, syntax & grammar)*** A property of an ${fref("/01-programming-language-theory/02-concepts/evaluation-statement-judgement.td")} that it can be derived using the evaluation rules in the calculus.

@@ -7,11 +7,9 @@ tags:
   - 'logic'
   - 'semantics'
   - 'type theory'
-tags:
-  - 'logic'
-  - 'semantics'
-  - 'type theory'
 ---
+
+⭐ ***(logic, semantics, type theory)*** The structural isomorphism between logic and type theory: propositions correspond to types, proofs to programs, and logical connectives to type constructors - so type-checking a program is the same as proof-checking a logical derivation.
 
 **Remark. [Brouwer-Heyting-Kolmogorov (BHK) interpretation](/programming-language-theory/02-concepts/brouwer-heyting-kolmogorov-bhk-interpretation)** makes this correspondence explicit:
 

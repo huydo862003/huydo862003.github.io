@@ -10,4 +10,4 @@ tags:
   - 'type theory'
 ---
 
-A mechanism that allows the reflection of the type of a value at runtime.
+⭐ ***(language feature/design, metaprogramming/self-reflection, runtime, type theory)*** A mechanism that allows the reflection of the type of a value at runtime.

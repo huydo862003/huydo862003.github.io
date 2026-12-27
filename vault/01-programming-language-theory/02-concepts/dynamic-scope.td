@@ -9,6 +9,4 @@ tags:
   - 'semantics'
 ---
 
-This is considered unambiguously wrong in language design - it makes programs unpredictable and tools unreliable.
-
-This is considered **unambiguously wrong** in language design - it makes programs unpredictable and tools unreliable.
+⭐ ***(runtime, semantics, language feature/design)*** This is considered **unambiguously wrong** in language design - it makes programs unpredictable and tools unreliable.

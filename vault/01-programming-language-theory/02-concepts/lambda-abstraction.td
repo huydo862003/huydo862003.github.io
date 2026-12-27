@@ -8,4 +8,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A ${fref("/01-programming-language-theory/02-concepts/lambda-term.td")} of the form $\lambda x.\  t$ - a function that binds variable $x$ over body $t$.
+⭐ ***(lambda calculus, syntax & grammar)*** A ${fref("/01-programming-language-theory/02-concepts/lambda-term.td")} of the form $\lambda x.\  t$ - a function that binds variable $x$ over body $t$.

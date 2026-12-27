@@ -11,6 +11,4 @@ tags:
   - 'type theory'
 ---
 
-Contracts on values that are themselves functions (or contain functions), presenting unique challenges because the contract cannot be fully checked immediately.
-
-Contracts on values that are themselves **functions** (or contain functions), presenting unique challenges because the contract cannot be fully checked immediately.
+⭐ ***(program analysis, runtime, semantics, type theory, language feature/design)*** Contracts on values that are themselves **functions** (or contain functions), presenting unique challenges because the contract cannot be fully checked immediately.

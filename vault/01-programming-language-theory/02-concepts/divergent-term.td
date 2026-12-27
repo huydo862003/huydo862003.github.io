@@ -6,9 +6,6 @@ status: 'mastered'
 tags:
   - 'lambda calculus'
   - 'semantics'
-tags:
-  - 'lambda calculus'
-  - 'semantics'
 ---
 
-A term that does not evaluate to a ${fref("/01-programming-language-theory/02-concepts/normal-form.td")}.
+⭐ ***(lambda calculus, semantics)*** A term that does not evaluate to a ${fref("/01-programming-language-theory/02-concepts/normal-form.td")}.

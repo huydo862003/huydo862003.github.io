@@ -17,4 +17,4 @@ tags:
 └┴─── left left (two opening parens)
 ```
 
-Reading left-to-right: `(` `(` `lambda` -> "left-left-lambda".
+⭐ ***(language feature/design, programming paradigm, syntax & grammar)*** Reading left-to-right: `(` `(` `lambda` -> "left-left-lambda".

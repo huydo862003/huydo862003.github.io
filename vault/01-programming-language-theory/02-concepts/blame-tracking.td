@@ -11,6 +11,4 @@ tags:
   - 'type theory'
 ---
 
-A mechanism that identifies which party (module, component, contract boundary) is responsible when a ${fref("/01-programming-language-theory/02-concepts/contract.td")} violation occurs.
-
-A mechanism that identifies **which party** (module, component, contract boundary) is responsible when a Contract violation occurs.
+⭐ ***(program analysis, runtime, semantics, type theory, language feature/design)*** A mechanism that identifies **which party** (module, component, contract boundary) is responsible when a Contract violation occurs.

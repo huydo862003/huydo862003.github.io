@@ -7,12 +7,6 @@ tags:
   - 'other mathematics'
   - 'semantics'
   - 'type theory'
-tags:
-  - 'other mathematics'
-  - 'semantics'
-  - 'type theory'
 ---
 
-The set of rules governing how names interact when combining program fragments, addressing whether bindings ${fref("/01-programming-language-theory/02-concepts/shadowing.td")}, conflict, or merge (central to understanding ${fref("/01-programming-language-theory/02-concepts/substitution.td")}, ${fref("/01-programming-language-theory/02-concepts/scope.td")}, and module composition).
-
-The **set of rules** governing how names interact when combining program fragments, addressing whether bindings shadow, conflict, or merge (central to understanding substitution, scope, and module composition).
+⭐ ***(semantics, type theory, other mathematics)*** The **set of rules** governing how names interact when combining program fragments, addressing whether bindings shadow, conflict, or merge (central to understanding substitution, scope, and module composition).

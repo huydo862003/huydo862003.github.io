@@ -9,4 +9,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-The language used to describe, define, or reason about another language (${fref("/01-programming-language-theory/02-concepts/object-language.td")}) - e.g., English and mathematical notation when specifying ${fref("/01-programming-language-theory/02-concepts/lambda-calculus.td")}.
+⭐ ***(linguistics, syntax & grammar)*** The language used to describe, define, or reason about another language (${fref("/01-programming-language-theory/02-concepts/object-language.td")}) - e.g., English and mathematical notation when specifying ${fref("/01-programming-language-theory/02-concepts/lambda-calculus.td")}.

@@ -6,10 +6,9 @@ status: 'mastered'
 tags:
   - 'lambda calculus'
   - 'semantics'
-tags:
-  - 'lambda calculus'
-  - 'semantics'
 ---
+
+⭐ ***(lambda calculus, semantics)*** A ${fref("/01-programming-language-theory/02-concepts/fixed-point-combinator.td")} satisfying $\text{fix}\ g = g\ (\text{fix}\ g)$, enabling general recursion in the pure lambda calculus without built-in recursive definitions.
 
 $$
 \text{fix} = \lambda f.\ (\lambda x.\ f\ (x\ x))\ (\lambda x.\ f (x\ x))

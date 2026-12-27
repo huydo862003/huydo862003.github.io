@@ -16,7 +16,7 @@ tags:
 ; Error if no outer x exists
 ```
 
-Python's multi-assignment's semantic is similar to parallel let:
+⭐ ***(language feature/design, syntax & grammar)*** Python's multi-assignment's semantic is similar to parallel let:
 
 ```python
 x = 1

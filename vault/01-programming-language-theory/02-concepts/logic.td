@@ -6,11 +6,6 @@ status: 'mastered'
 tags:
   - 'formal system'
   - 'logic'
-tags:
-  - 'formal system'
-  - 'logic'
 ---
 
-A ${fref("/01-programming-language-theory/02-concepts/formal-system.td")} for reasoning about truth, validity, and inference, defining syntax for propositions and rules for deriving conclusions.
-
-A **formal system** for reasoning about truth, validity, and inference, defining syntax for propositions and rules for deriving conclusions.
+⭐ ***(logic, formal system)*** A **formal system** for reasoning about truth, validity, and inference, defining syntax for propositions and rules for deriving conclusions.

@@ -7,7 +7,7 @@ tags:
   - 'database'
 ---
 
-A separate storage system in PostgreSQL for large binary data. Files are stored in the system-managed `pg_largeobject` table, referenced by OID.
+⭐ ***(database)*** A separate storage system in PostgreSQL for large binary data. Files are stored in the system-managed `pg_largeobject` table, referenced by OID.
 
 ## Properties
 

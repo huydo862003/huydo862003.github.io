@@ -9,4 +9,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-Example: ${fref("/01-programming-language-theory/02-concepts/parallel-simultaneous-let.td")} in Scheme is actually a ${fref("/01-programming-language-theory/02-concepts/syntactic-sugar.td")} for IIFE.
+⭐ ***(language feature/design, programming paradigm, syntax & grammar)*** Example: ${fref("/01-programming-language-theory/02-concepts/parallel-simultaneous-let.td")} in Scheme is actually a ${fref("/01-programming-language-theory/02-concepts/syntactic-sugar.td")} for IIFE.

@@ -9,6 +9,4 @@ tags:
   - 'semantics'
 ---
 
-::: info
-(Semantics, Language feature/design, Programming paradigm) A ${fref("/01-programming-language-theory/02-concepts/class.td")} that extends a parent class.
-:::
+⭐ ***(semantics, language feature/design, programming paradigm)*** A ${fref("/01-programming-language-theory/02-concepts/class.td")} that extends a parent class.

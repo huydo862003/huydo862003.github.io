@@ -1,13 +1,12 @@
 ---
 _type: PltConcept
-_label: "PltConcept"
-status: "learning"
+_label: 'Arena'
+journey: fref("/01-programming-language-theory/index.td")
+status: 'learning'
 blocks:
-  - fref('./arena-allocator.td')
+  - fref("/01-programming-language-theory/02-concepts/arena-allocator.td")
 tags:
   - 'compiler implementation'
 ---
 
-::: info
-(Compiler implementation) Same as ${fref("./region.td")}.
-:::
+⭐ ***(compiler implementation)*** Same as ${fref("/01-programming-language-theory/02-concepts/region.td")}.

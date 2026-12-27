@@ -1,6 +1,6 @@
 ---
 _type: PltFlashcard
-_label: "What's the relation between the Y-combinator and the omega combinator?"
+_label: 'What\'s the relation between the Y-combinator and the omega combinator?'
 concepts:
   - fref("/01-programming-language-theory/02-concepts/pure-untyped-lambda-calculus.td")
   - fref("/01-programming-language-theory/02-concepts/runtime-error.td")

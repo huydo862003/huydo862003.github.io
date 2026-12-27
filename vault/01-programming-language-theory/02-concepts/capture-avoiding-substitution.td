@@ -21,9 +21,9 @@ $$
 $$
 
 - $[x \to s](t_1\ t_2) = [x \to s]t_1\ [x \to s]t_2$
-- Practical foundations for programming languages 's notation
+- ${fref("/01-programming-language-theory/01-books/02-practical-foundations-for-programming-languages/index.td")} 's notation
 
-    A substitution $[b / x]$ is a ${fref("/01-programming-language-theory/02-concepts/partial-function.td")} on the set of ${fref("/01-programming-language-theory/02-concepts/abstract-syntax-tree-ast.td")}s $\mathcal{A}$. Given the set of variables $\mathcal{X}$ and an AST $a \in \mathcal{A}$:
+⭐ ***(lambda calculus, semantics)*** A substitution $[b / x]$ is a ${fref("/01-programming-language-theory/02-concepts/partial-function.td")} on the set of ${fref("/01-programming-language-theory/02-concepts/abstract-syntax-tree-ast.td")}s $\mathcal{A}$. Given the set of variables $\mathcal{X}$ and an AST $a \in \mathcal{A}$:
 
   - If $a = x \in \mathcal{X}$ then $[b/x]a = b$.
   - If $a = y \in \mathcal{X}$ and $y \neq x$ then $[b/x]y = y$.

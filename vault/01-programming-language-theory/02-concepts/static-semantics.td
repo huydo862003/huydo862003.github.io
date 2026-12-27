@@ -5,10 +5,6 @@ journey: fref("/01-programming-language-theory/index.td")
 status: 'learning'
 tags:
   - 'semantics'
-tags:
-  - 'semantics'
 ---
 
-The meaning of programs determinable without execution - type checking, scope resolution, and other compile-time analyses that reject ill-formed programs.
-
-The **meaning of programs** determinable without execution - type checking, scope resolution, and other compile-time analyses that reject ill-formed programs.
+⭐ ***(semantics)*** The **meaning of programs** determinable without execution - type checking, scope resolution, and other compile-time analyses that reject ill-formed programs.

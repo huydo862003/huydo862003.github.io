@@ -1,6 +1,6 @@
 ---
 _type: PltFlashcard
-_label: "How to utilize the property of word-aligned addresses to optimize number's place"
+_label: 'How to utilize the property of word-aligned addresses to optimize number\'s place'
 books:
   - fref("/01-programming-language-theory/01-books/04-programming-languages-application-and-interpretation/05-chapter-5-types.td")
 tags:

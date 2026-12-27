@@ -9,4 +9,4 @@ tags:
   - 'set theory & relation'
 ---
 
-A total ordering on sequences that compares elements position-by-position from left to right, with the first differing position determining precedence - like dictionary ordering of words.
+⭐ ***(order & lattice theory, set theory & relation)*** A total ordering on sequences that compares elements position-by-position from left to right, with the first differing position determining precedence - like dictionary ordering of words.

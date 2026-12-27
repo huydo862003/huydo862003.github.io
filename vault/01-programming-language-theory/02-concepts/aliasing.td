@@ -9,4 +9,4 @@ tags:
   - 'semantics'
 ---
 
-A semantic phenomenon where multiple identifiers, references, or paths denote the same memory location, causing mutations through one to be observable through the others - complicating reasoning, optimization, and safety guarantees.
+⭐ ***(language feature/design, semantics)*** A semantic phenomenon where multiple identifiers, references, or paths denote the same memory location, causing mutations through one to be observable through the others - complicating reasoning, optimization, and safety guarantees.

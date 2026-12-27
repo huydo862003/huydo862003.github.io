@@ -8,6 +8,4 @@ tags:
   - 'set theory & relation'
 ---
 
-::: info
-(Language feature/design) A reusable piece of code that returns a result.
-:::
+⭐ ***(language feature/design, set theory & relation)*** A reusable piece of code that returns a result.

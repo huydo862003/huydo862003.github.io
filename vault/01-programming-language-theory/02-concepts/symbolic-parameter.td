@@ -7,4 +7,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-Analogous to ${fref("/01-programming-language-theory/02-concepts/symbol.td")}.
+⭐ ***(syntax & grammar)*** Analogous to ${fref("/01-programming-language-theory/02-concepts/symbol.td")}.

@@ -8,4 +8,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-Given a set of variable $\mathcal{X}$, a Variable $v \notin \mathcal{X}$.
+⭐ ***(semantics, syntax & grammar)*** Given a set of variable $\mathcal{X}$, a Variable $v \notin \mathcal{X}$.

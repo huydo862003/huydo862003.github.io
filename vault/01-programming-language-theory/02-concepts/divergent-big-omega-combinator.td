@@ -9,4 +9,4 @@ tags:
   - 'semantics'
 ---
 
-Formula: $\Omega = (\lambda x.\ x\ x)\ (\lambda x.\ x\ x)$
+⭐ ***(lambda calculus, semantics)*** Formula: $\Omega = (\lambda x.\ x\ x)\ (\lambda x.\ x\ x)$

@@ -8,4 +8,4 @@ tags:
   - 'proof/reason technique'
 ---
 
-A syntactic structure of a given sentence.
+⭐ ***(formal system, proof/reason technique)*** A syntactic structure of a given sentence.

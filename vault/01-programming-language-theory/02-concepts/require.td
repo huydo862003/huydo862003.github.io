@@ -10,4 +10,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-[Rocq] A **command** in Rocq that loads a compiled module into memory, making its contents available but not directly accessible without qualification.
+⭐ ***(language feature/design, programming paradigm, semantics, syntax & grammar)*** [Rocq] A **command** in Rocq that loads a compiled module into memory, making its contents available but not directly accessible without qualification.

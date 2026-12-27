@@ -5,9 +5,9 @@ journey: fref("/01-programming-language-theory/index.td")
 status: 'mastered'
 tags:
   - 'logic'
-tags:
-  - 'logic'
 ---
+
+⭐ ***(logic)*** In intuitionistic logic, a statement that is not merely a truth value but a problem to be solved - asserting $P$ means exhibiting a construction that witnesses $P$, distinct from a boolean value.
 
 -> true/false do not merely \"corresponds to reality.\"
 

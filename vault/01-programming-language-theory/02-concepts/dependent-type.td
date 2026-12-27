@@ -6,12 +6,9 @@ status: 'learning'
 tags:
   - 'logic'
   - 'type theory'
-tags:
-  - 'logic'
-  - 'type theory'
 ---
 
-Consider the $\\text{head}$ function which returns the first item of a list.
+⭐ ***(logic, type theory)*** Consider the $\text{head}$ function which returns the first item of a list.
 
 - Elaboration
   - Simple types can say "this is a list" but not "this is a list of length 5".

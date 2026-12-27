@@ -9,6 +9,8 @@ tags:
   - 'semantics'
 ---
 
+⭐ ***(language feature/design, runtime, semantics)*** The implicit conversion of a primitive value to its corresponding wrapper/object type (and vice versa), performed automatically by the language runtime when an operation expects the object type.
+
 Example:
 
 ```tsx

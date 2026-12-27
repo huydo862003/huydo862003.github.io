@@ -1,6 +1,6 @@
 ---
 _type: PltFlashcard
-_label: "Which types are supported in conditional expressions' conditions in Rocq? Why? W"
+_label: 'Which types are supported in conditional expressions\' conditions in Rocq? Why? W'
 concepts:
   - fref("/01-programming-language-theory/02-concepts/conditional-expression.td")
 books:

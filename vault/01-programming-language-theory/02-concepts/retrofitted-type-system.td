@@ -9,6 +9,4 @@ tags:
   - 'type theory'
 ---
 
-A ${fref("/01-programming-language-theory/02-concepts/type-system.td")} added to an existing untyped language after the fact - must accommodate existing idioms and codebases rather than designing types from scratch.
-
-A type system **added to an existing untyped language** after the fact - must accommodate existing idioms and codebases rather than designing types from scratch.
+⭐ ***(type theory, language feature/design)*** A type system **added to an existing untyped language** after the fact - must accommodate existing idioms and codebases rather than designing types from scratch.

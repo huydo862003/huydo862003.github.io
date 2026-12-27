@@ -19,4 +19,4 @@ $$
 \displaystyle\frac{\mathcal{P}(a_1)\ \dots\ \mathcal{P}(a_k)}{\mathcal{P}(a)}
 $$
 
-In this case, all the ${fref("/01-programming-language-theory/02-concepts/instance-of-the-judgment-form.td")}s $\mathcal{P}(a_i)$ are the **inductive hypotheses**.
+⭐ ***(logic, proof/reason technique, set theory & relation)*** In this case, all the ${fref("/01-programming-language-theory/02-concepts/instance-of-the-judgment-form.td")}s $\mathcal{P}(a_i)$ are the **inductive hypotheses**.

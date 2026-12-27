@@ -8,6 +8,4 @@ tags:
   - 'language feature/design'
 ---
 
-A data structure that groups a fixed number of values of possibly different types (like (1, \"hello\", true)), accessed by position rather than name.
-
-A **data structure** that groups a fixed number of values of possibly different types (like `(1, "hello", true)`), accessed by position rather than name.
+⭐ ***(language feature/design, data structure & algorithm)*** A **data structure** that groups a fixed number of values of possibly different types (like `(1, "hello", true)`), accessed by position rather than name.

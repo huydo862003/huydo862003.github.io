@@ -5,10 +5,6 @@ journey: fref("/01-programming-language-theory/index.td")
 status: 'mastered'
 tags:
   - 'programming paradigm'
-tags:
-  - 'programming paradigm'
 ---
 
-A style or philosophy of programming characterized by its core concepts and patterns (like functional, imperative, object-oriented, or logic programming).
-
-A **style or philosophy** of programming characterized by its core concepts and patterns (like functional, imperative, object-oriented, or logic programming).
+⭐ ***(programming paradigm)*** A **style or philosophy** of programming characterized by its core concepts and patterns (like functional, imperative, object-oriented, or logic programming).

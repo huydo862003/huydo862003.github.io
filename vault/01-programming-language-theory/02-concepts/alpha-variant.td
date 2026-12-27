@@ -8,4 +8,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-If two terms are related by the ${fref("/01-programming-language-theory/02-concepts/alpha-equivalence.td")} relation, they are alpha-variants.
+⭐ ***(semantics, syntax & grammar)*** If two terms are related by the ${fref("/01-programming-language-theory/02-concepts/alpha-equivalence.td")} relation, they are alpha-variants.

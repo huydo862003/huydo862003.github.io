@@ -8,4 +8,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A syntactic construct that introduces a variable and defines its scope. In ${fref("/01-programming-language-theory/02-concepts/lambda-calculus.td")}, it's the variable directly following $\lambda$.
+⭐ ***(lambda calculus, syntax & grammar)*** A syntactic construct that introduces a variable and defines its scope. In ${fref("/01-programming-language-theory/02-concepts/lambda-calculus.td")}, it's the variable directly following $\lambda$.

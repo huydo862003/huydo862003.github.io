@@ -8,6 +8,4 @@ tags:
   - 'semantics'
 ---
 
-::: info
-(Language feature/design) An ${fref("/01-programming-language-theory/02-concepts/evaluation-strategy.td")} such that an argument is evaluated before passing into the function call.
-:::
+⭐ ***(language feature/design, semantics)*** An ${fref("/01-programming-language-theory/02-concepts/evaluation-strategy.td")} such that an argument is evaluated before passing into the function call.

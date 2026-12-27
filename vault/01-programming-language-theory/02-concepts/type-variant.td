@@ -8,4 +8,4 @@ tags:
   - 'type theory'
 ---
 
-A variant of a ${fref("/01-programming-language-theory/02-concepts/sum-type.td")}.
+⭐ ***(language feature/design, type theory)*** A variant of a ${fref("/01-programming-language-theory/02-concepts/sum-type.td")}.

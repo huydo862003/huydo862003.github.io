@@ -6,11 +6,6 @@ status: 'reviewing'
 tags:
   - 'formal system'
   - 'semantics'
-tags:
-  - 'formal system'
-  - 'semantics'
 ---
 
-A style of semantic which defines evaluation via ${fref("/01-programming-language-theory/02-concepts/evaluation-statement-judgement.td")} of the form $t \\Downarrow v$, relating a term directly to its final value in a single derivation rather than through int
-
-A style of semantic which defines evaluation via Evaluation statement/judgement of the form $t \Downarrow v$, relating a term directly to its final value in a single derivation rather than through intermediate steps.
+⭐ ***(semantics, formal system)*** A style of semantic which defines evaluation via Evaluation statement/judgement of the form $t \Downarrow v$, relating a term directly to its final value in a single derivation rather than through intermediate steps.

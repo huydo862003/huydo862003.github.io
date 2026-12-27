@@ -9,4 +9,4 @@ tags:
   - 'semantics'
 ---
 
-Program analysis performed without executing the code, including type checking, dataflow analysis, and abstract interpretation. Can detect certain errors and properties before runtime.
+⭐ ***(language feature/design, program analysis, semantics)*** Program analysis performed without executing the code, including type checking, dataflow analysis, and abstract interpretation. Can detect certain errors and properties before runtime.

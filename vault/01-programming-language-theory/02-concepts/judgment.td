@@ -5,13 +5,9 @@ journey: fref("/01-programming-language-theory/index.td")
 status: 'mastered'
 tags:
   - 'logic'
-tags:
-  - 'logic'
 ---
 
-::: info
-(Logic) The mental act of affirming or denying a ${fref("/01-programming-language-theory/02-concepts/proposition.td")} is true.
-:::
+⭐ ***(logic)*** The mental act of affirming or denying a ${fref("/01-programming-language-theory/02-concepts/proposition.td")} is true.
 
 - Differences from Propositions
   - **Content vs Act**

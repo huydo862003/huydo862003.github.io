@@ -9,4 +9,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A construct that adds no expressive power but can be translated into more primitive forms, e.g., $\text{let}\ x = s\ \text{in}\  t$ desugars to $(\lambda x.\ t)\ s$.
+⭐ ***(language feature/design, syntax & grammar)*** A construct that adds no expressive power but can be translated into more primitive forms, e.g., $\text{let}\ x = s\ \text{in}\  t$ desugars to $(\lambda x.\ t)\ s$.

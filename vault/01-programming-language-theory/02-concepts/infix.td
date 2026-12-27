@@ -8,6 +8,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A Fixity where an operator appears between its two arguments (like x + y), as opposed to prefix or postfix.
-
-A ${fref("/01-programming-language-theory/02-concepts/fixity.td")} where an operator appears between its two arguments (like `x + y`), as opposed to prefix or postfix.
+⭐ ***(syntax & grammar)*** A ${fref("/01-programming-language-theory/02-concepts/fixity.td")} where an operator appears between its two arguments (like `x + y`), as opposed to prefix or postfix.

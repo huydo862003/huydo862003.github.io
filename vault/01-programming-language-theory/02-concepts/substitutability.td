@@ -9,6 +9,4 @@ tags:
   - 'type theory'
 ---
 
-The semantic/behavioral property that one value can safely replace another without breaking program correctness, of which ${fref("/01-programming-language-theory/02-concepts/type-compatibility.td")} is a static approximation of.
-
-The semantic/behavioral property that one value can **safely replace** another without breaking program correctness, of which ${fref("/01-programming-language-theory/02-concepts/type-compatibility.td")} is a static approximation of.
+⭐ ***(semantics, type theory, language feature/design)*** The semantic/behavioral property that one value can **safely replace** another without breaking program correctness, of which ${fref("/01-programming-language-theory/02-concepts/type-compatibility.td")} is a static approximation of.

@@ -8,4 +8,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A variable to which an object is substituted in.
+⭐ ***(semantics, syntax & grammar)*** A variable to which an object is substituted in.

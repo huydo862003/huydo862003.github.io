@@ -11,7 +11,5 @@ tags:
   - 'proof/reason technique'
 ---
 
-Tools: Rocq (formerly Coq)
-
-- (Logic, Proof/Reason technique) A **logical argument** establishing the truth of a proposition.
-- (Language feature/design, Programming paradigm, Formal system, Proof/Reason technique) In Rocq, a term of a propositional type constructed interactively via tactics or directly as a term. This draws from the ${fref("/01-programming-language-theory/02-concepts/curry-howard-correspondence.td")}.
+⭐ ***(logic, proof/reason technique)*** A **logical argument** establishing the truth of a proposition.
+⭐ ***(language feature/design, programming paradigm, formal system, proof/reason technique)*** In Rocq, a term of a propositional type constructed interactively via tactics or directly as a term. This draws from the ${fref("/01-programming-language-theory/02-concepts/curry-howard-correspondence.td")}.

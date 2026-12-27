@@ -10,4 +10,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A more convenient or readable syntax that is transformed into a ${fref("/01-programming-language-theory/02-concepts/core-calculus-language.td")} construct, providing expressiveness without extending the language's fundamental semantics.
+⭐ ***(compiler implementation, language feature/design, syntax & grammar)*** A more convenient or readable syntax that is transformed into a ${fref("/01-programming-language-theory/02-concepts/core-calculus-language.td")} construct, providing expressiveness without extending the language's fundamental semantics.

@@ -9,6 +9,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-::: info
-(Syntax & Grammar) According to Practical foundations for programming languages , the child of an Operator in an [Abstract syntax tree (AST)](/plt/concepts/abstract-syntax-tree-ast).
-:::
+⭐ ***(syntax & grammar, language feature/design, semantics)*** According to ${fref("/01-programming-language-theory/01-books/02-practical-foundations-for-programming-languages/index.td")} , the child of an Operator in an [Abstract syntax tree (AST)](/plt/concepts/abstract-syntax-tree-ast).

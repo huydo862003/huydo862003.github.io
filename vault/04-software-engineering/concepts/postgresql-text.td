@@ -9,7 +9,7 @@ tags:
   - 'database'
 ---
 
-A PostgreSQL column type that stores character data with UTF-8 encoding validation.
+⭐ ***(database)*** A PostgreSQL column type that stores character data with UTF-8 encoding validation.
 
 ## Properties
 

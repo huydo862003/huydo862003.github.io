@@ -10,7 +10,7 @@ tags:
 
 ## Saga Pattern
 
-A pattern that only arises in systems that have distributed databases and want to perform a transaction that span several databases in a way that is close to the desirable ACID properties.
+⭐ ***(distributed systems)*** A pattern that only arises in systems that have distributed databases and want to perform a transaction that span several databases in a way that is close to the desirable ACID properties.
 
 ### Example Scenario
 
@@ -20,7 +20,7 @@ You have:
 - A business transaction that spans multiple services.
 - We want as much as atomicity, consistency, isolation and durability as possible (possibly with different prioritization).
 
-This essentially disables us from using a local ACID transaction.
+⭐ ***(microservices)*** This essentially disables us from using a local ACID transaction.
 
 How do we implement the business transaction?
 
@@ -48,13 +48,13 @@ There are multiple pitfalls to this:
 
 #### Two Patterns
 
-This sections explains two patterns usually used in SAGA
+⭐ ***(distributed systems, microservices)*** This sections explains two patterns usually used in SAGA
 
 ##### Choreography-based SAGA
 
-No central coordinator.
+⭐ ***(distributed systems)*** No central coordinator.
 
-Each service listens for events, completes its local transaction, and emits an event that triggers the next service. The SAGA flow is implicit: scattered across services' event handlers.
+⭐ ***(microservices)*** Each service listens for events, completes its local transaction, and emits an event that triggers the next service. The SAGA flow is implicit: scattered across services' event handlers.
 
 - Decoupled, no single point of failure.
 - Flow is hard to trace and debug because there is no single place describes it.
@@ -62,7 +62,7 @@ Each service listens for events, completes its local transaction, and emits an e
 
 ##### Orchestration-based SAGA
 
-A central orchestrator holds the SAGA's state machine. It tells each service what to do, waits for replies, and triggers compensations on failure. The SAGA flow is explicit - lives in one place.
+⭐ ***(distributed systems)*** A central orchestrator holds the SAGA's state machine. It tells each service what to do, waits for replies, and triggers compensations on failure. The SAGA flow is explicit - lives in one place.
 
 - Easy to reason about, trace, and modify.
 - Participating services stay simple - just handle commands.
@@ -73,7 +73,7 @@ A central orchestrator holds the SAGA's state machine. It tells each service wha
 
 #### Analysis
 
-SAGA enables data (eventual) consistency across multiple services without distributed transactions.
+⭐ ***(microservices)*** SAGA enables data (eventual) consistency across multiple services without distributed transactions.
 
 ##### Drawbacks
 

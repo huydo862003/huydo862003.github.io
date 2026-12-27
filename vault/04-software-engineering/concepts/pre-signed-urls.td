@@ -7,7 +7,7 @@ tags:
   - 'architecture'
 ---
 
-A pattern where the server generates a temporary, authenticated URL that allows a client to upload or download directly from blob storage (S3, Azure Blob, etc.) without going through the backend.
+⭐ ***(architecture)*** A pattern where the server generates a temporary, authenticated URL that allows a client to upload or download directly from blob storage (S3, Azure Blob, etc.) without going through the backend.
 
 ## Upload Flow
 
@@ -15,11 +15,11 @@ A pattern where the server generates a temporary, authenticated URL that allows 
 2. Backend stores metadata in DB and generates a pre-signed URL for the blob store.
 3. Client uploads file content directly to blob storage using that URL.
 
-The backend never touches the file bytes. This reduces memory pressure and scales better.
+⭐ ***(architecture)*** The backend never touches the file bytes. This reduces memory pressure and scales better.
 
 ## Download Flow
 
-The same pattern in reverse. The backend generates a pre-signed download URL. The client fetches directly from blob storage (often via CDN).
+⭐ ***(architecture)*** The same pattern in reverse. The backend generates a pre-signed download URL. The client fetches directly from blob storage (often via CDN).
 
 ## Error Handling
 

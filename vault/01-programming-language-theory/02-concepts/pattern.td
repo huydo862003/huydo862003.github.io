@@ -8,6 +8,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A structural template that matches values by shape (using constructors, variables, or wildcards), enabling destructuring and case analysis in match expressions.
-
-A **structural template** that matches values by shape (using constructors, variables, or wildcards), enabling destructuring and case analysis in `match` expressions.
+⭐ ***(syntax & grammar, language feature/design)*** A **structural template** that matches values by shape (using constructors, variables, or wildcards), enabling destructuring and case analysis in `match` expressions.

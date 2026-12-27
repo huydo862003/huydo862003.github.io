@@ -8,7 +8,7 @@ tags:
   - 'syntax & grammar'
 ---
 
-holds. It asserts that every statement is either true or false, with no middle ground.
+⭐ ***(logic, syntax & grammar)*** holds. It asserts that every statement is either true or false, with no middle ground.
 
 $$
 A \lor \neg A

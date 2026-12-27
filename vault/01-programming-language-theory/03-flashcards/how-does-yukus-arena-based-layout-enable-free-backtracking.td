@@ -1,6 +1,6 @@
 ---
 _type: PltFlashcard
-_label: "How does Yuku's arena-based layout enable free backtracking?"
+_label: 'How does Yuku\'s arena-based layout enable free backtracking?'
 concepts:
   - fref("/01-programming-language-theory/02-concepts/parsing.td")
   - fref("/01-programming-language-theory/02-concepts/arena.td")

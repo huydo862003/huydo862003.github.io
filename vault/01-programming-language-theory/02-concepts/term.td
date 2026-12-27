@@ -10,4 +10,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A term is a syntactic phrase in a grammar that represents computation and evaluates to a value - unlike ${fref("/01-programming-language-theory/02-concepts/expression.td")} which broadly encompasses any well-formed syntactic construct including types, patterns, and declarations.
+⭐ ***(lambda calculus, linguistics, syntax & grammar)*** A term is a syntactic phrase in a grammar that represents computation and evaluates to a value - unlike ${fref("/01-programming-language-theory/02-concepts/expression.td")} which broadly encompasses any well-formed syntactic construct including types, patterns, and declarations.

@@ -9,7 +9,8 @@ tags:
   - 'syntax & grammar'
 ---
 
-\\frac{A \\quad B}{A \\land B} & & (\\land\\text{-intro}) \\\\ \\\\
+
+⭐ ***(formal system, logic, syntax & grammar)*** A logic that rejects the law of excluded middle and double-negation elimination, requiring constructive proofs: asserting $P$ means exhibiting an explicit construction that witnesses $P$.
 
 - Inference rules
   - Conjunction

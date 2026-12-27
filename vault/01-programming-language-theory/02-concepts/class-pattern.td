@@ -8,6 +8,8 @@ tags:
   - 'programming paradigm'
 ---
 
+⭐ ***(programming paradigm)*** An approach to simulating OOP classes using closures: an object is a dispatch function over message names whose internal state is captured by the enclosing scope.
+
 This pattern has many variants:
 
 - Basic class pattern

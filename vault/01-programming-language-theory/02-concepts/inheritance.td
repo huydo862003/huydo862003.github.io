@@ -8,6 +8,6 @@ tags:
   - 'programming paradigm'
 ---
 
-A mechanism where a class (subclass) derives properties and behaviors from another class (superclass), enabling code reuse and establishing an \"is-a\" relationship between types. This coupling between
+⭐ ***(language feature/design)*** A mechanism where a class (subclass) derives properties and behaviors from another class (superclass), enabling code reuse and establishing an \"is-a\" relationship between types. This coupling between
 
-A mechanism where a class (${fref("/01-programming-language-theory/02-concepts/subclass.td")}) derives properties and behaviors from another class (${fref("/01-programming-language-theory/02-concepts/supertype.td")}), enabling code reuse and establishing an "is-a" relationship between types. This coupling between code reuse and ${fref("/01-programming-language-theory/02-concepts/subtyping.td")} is one of the core issues of inheritance.
+⭐ ***(programming paradigm)*** A mechanism where a class (${fref("/01-programming-language-theory/02-concepts/subclass.td")}) derives properties and behaviors from another class (${fref("/01-programming-language-theory/02-concepts/supertype.td")}), enabling code reuse and establishing an "is-a" relationship between types. This coupling between code reuse and ${fref("/01-programming-language-theory/02-concepts/subtyping.td")} is one of the core issues of inheritance.

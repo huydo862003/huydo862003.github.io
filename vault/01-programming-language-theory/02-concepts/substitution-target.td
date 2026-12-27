@@ -7,4 +7,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-The parameterized expression whose variables are substituted with objects.
+⭐ ***(syntax & grammar)*** The parameterized expression whose variables are substituted with objects.

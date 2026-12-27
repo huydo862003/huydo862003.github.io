@@ -10,6 +10,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A syntactic construct that groups statements and typically introduces a new scope for local bindings - delimited by braces { }, keywords (begin/end), or indentation depending on the language.
-
-A syntactic construct that groups statements and typically introduces a new scope for local bindings - delimited by braces `{ }`, keywords (`begin`/`end`), or indentation depending on the language.
+⭐ ***(semantics, syntax & grammar, language feature/design)*** A syntactic construct that groups statements and typically introduces a new scope for local bindings - delimited by braces `{ }`, keywords (`begin`/`end`), or indentation depending on the language.

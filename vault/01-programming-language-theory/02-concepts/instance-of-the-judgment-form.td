@@ -8,4 +8,4 @@ tags:
   - 'set theory & relation'
 ---
 
-A ${fref("/01-programming-language-theory/02-concepts/judgment-form.td")} applied with one or more values. For a judgment form $-\ J$ and a value $a$, it is written as $a\ J$ or $J\ a$.
+⭐ ***(logic, set theory & relation)*** A ${fref("/01-programming-language-theory/02-concepts/judgment-form.td")} applied with one or more values. For a judgment form $-\ J$ and a value $a$, it is written as $a\ J$ or $J\ a$.

@@ -8,6 +8,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-Given a set of variables $\\mathcal{X}$ and a finite sequence of variables $\\vec{x}$, a bijection $\\rho : \\vec{x} \\leftrightarrow \\vec{x}'$ between $\\vec{x}$ and $\\vec{x}'$, where $\\vec{x}'$ is fresh f
-
-Given a set of variables $\mathcal{X}$ and a finite sequence of variables $\vec{x}$, a bijection $\rho : \vec{x} \leftrightarrow \vec{x}'$ between $\vec{x}$ and $\vec{x}'$, where $\vec{x}'$ is fresh for $\mathcal{X}$.
+⭐ ***(syntax & grammar)*** Given a set of variables $\mathcal{X}$ and a finite sequence of variables $\vec{x}$, a bijection $\rho : \vec{x} \leftrightarrow \vec{x}'$ between $\vec{x}$ and $\vec{x}'$, where $\vec{x}'$ is fresh for $\mathcal{X}$.

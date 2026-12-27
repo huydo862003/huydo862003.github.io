@@ -9,6 +9,4 @@ tags:
   - 'programming paradigm'
 ---
 
-A programming paradigm where multiple computations execute in overlapping time periods, managing shared resources and coordination through synchronization primitives.
-
-A **programming paradigm** where multiple computations execute in overlapping time periods, managing shared resources and coordination through synchronization primitives.
+⭐ ***(language feature/design, programming paradigm, concurrency theory)*** A **programming paradigm** where multiple computations execute in overlapping time periods, managing shared resources and coordination through synchronization primitives.

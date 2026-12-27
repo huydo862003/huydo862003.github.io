@@ -8,4 +8,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A variable that is not bound by any enclosing $\lambda$. Contrast with ${fref("/01-programming-language-theory/02-concepts/bound-variable.td")}.
+⭐ ***(lambda calculus, syntax & grammar)*** A variable that is not bound by any enclosing $\lambda$. Contrast with ${fref("/01-programming-language-theory/02-concepts/bound-variable.td")}.

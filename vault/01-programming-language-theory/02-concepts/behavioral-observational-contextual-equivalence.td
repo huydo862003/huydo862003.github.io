@@ -6,9 +6,6 @@ status: 'mastered'
 tags:
   - 'program analysis'
   - 'semantics'
-tags:
-  - 'program analysis'
-  - 'semantics'
 ---
 
-Example: $\lambda x.\ x \simeq \lambda x.\ (\lambda y.\ y)\ x$
+⭐ ***(program analysis, semantics)*** Example: $\lambda x.\ x \simeq \lambda x.\ (\lambda y.\ y)\ x$

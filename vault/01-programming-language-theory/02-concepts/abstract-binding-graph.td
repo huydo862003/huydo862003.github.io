@@ -9,4 +9,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-An extension of [Abstract binding tree (ABT)](/plt/concepts/abstract-binding-tree-abt)s to a [Directed acyclic graph (DAG)](/plt/concepts/directed-acyclic-graph-dag) structure while preserving the binding discipline.
+⭐ ***(semantics, syntax & grammar)*** An extension of [Abstract binding tree (ABT)](/plt/concepts/abstract-binding-tree-abt)s to a [Directed acyclic graph (DAG)](/plt/concepts/directed-acyclic-graph-dag) structure while preserving the binding discipline.

@@ -6,9 +6,6 @@ status: 'mastered'
 tags:
   - 'lambda calculus'
   - 'semantics'
-tags:
-  - 'lambda calculus'
-  - 'semantics'
 ---
 
-Formula: $\text{id} = \lambda x.\ x$
+⭐ ***(lambda calculus, semantics)*** Formula: $\text{id} = \lambda x.\ x$

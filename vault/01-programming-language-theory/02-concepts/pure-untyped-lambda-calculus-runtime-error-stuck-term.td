@@ -3,7 +3,11 @@ _type: PltConcept
 _label: 'Pure untyped lambda calculus runtime error stuck term'
 journey: fref("/01-programming-language-theory/index.td")
 status: 'learning'
+tags:
+  - 'lambda calculus'
+  - 'semantics'
 ---
+⭐ ***(lambda calculus, semantics)*** A stuck term in pure untyped lambda calculus is a closed, non-value term on which no evaluation rule applies, representing a runtime error; the type system's role is to prevent such stuck states.
 
 $$
 \begin{array}{l r c l}

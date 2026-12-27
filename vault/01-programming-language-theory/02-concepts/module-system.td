@@ -10,6 +10,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A language feature that organizes code into namespaced units with controlled visibility, enabling encapsulation, separate compilation, and abstraction through signatures/interfaces.
-
-A **language feature** that organizes code into namespaced units with controlled visibility, enabling encapsulation, separate compilation, and abstraction through signatures/interfaces.
+⭐ ***(programming paradigm, semantics, syntax & grammar, language feature/design)*** A **language feature** that organizes code into namespaced units with controlled visibility, enabling encapsulation, separate compilation, and abstraction through signatures/interfaces.

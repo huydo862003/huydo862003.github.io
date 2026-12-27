@@ -10,4 +10,4 @@ tags:
   - 'set theory & relation'
 ---
 
-A definition technique that define more than one sets at once as a collection of ${fref("/01-programming-language-theory/02-concepts/inference-rule.td")}s to determine membership of the elements of the sets - each inference rule shall refer to the sets in its ${fref("/01-programming-language-theory/02-concepts/premise.td")}s and its ${fref("/01-programming-language-theory/02-concepts/conclusion.td")}s.
+⭐ ***(logic, proof/reason technique, set theory & relation)*** A definition technique that define more than one sets at once as a collection of ${fref("/01-programming-language-theory/02-concepts/inference-rule.td")}s to determine membership of the elements of the sets - each inference rule shall refer to the sets in its ${fref("/01-programming-language-theory/02-concepts/premise.td")}s and its ${fref("/01-programming-language-theory/02-concepts/conclusion.td")}s.

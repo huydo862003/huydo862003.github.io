@@ -9,6 +9,4 @@ tags:
   - 'type theory'
 ---
 
-A type with a bounded number of inhabitants (like bool with 2 or enum with fixed variants), often enabling exhaustive enumeration or decidable equality.
-
-A **type** with a bounded number of inhabitants (like `bool` with 2 or `enum` with fixed variants), often enabling exhaustive enumeration or decidable equality. Contrast with ${fref("/01-programming-language-theory/02-concepts/infinite-type.td")}.
+⭐ ***(programming paradigm, type theory, language feature/design)*** A **type** with a bounded number of inhabitants (like `bool` with 2 or `enum` with fixed variants), often enabling exhaustive enumeration or decidable equality. Contrast with ${fref("/01-programming-language-theory/02-concepts/infinite-type.td")}.

@@ -9,4 +9,4 @@ tags:
   - 'set theory & relation'
 ---
 
-Synonymous with ${fref("/01-programming-language-theory/02-concepts/forward-chaining.td")}.
+⭐ ***(logic, proof/reason technique, set theory & relation)*** Synonymous with ${fref("/01-programming-language-theory/02-concepts/forward-chaining.td")}.

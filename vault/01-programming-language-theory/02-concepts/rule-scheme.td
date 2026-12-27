@@ -8,4 +8,4 @@ tags:
   - 'set theory & relation'
 ---
 
-Synonymous with ${fref("/01-programming-language-theory/02-concepts/rule-schema.td")}.
+⭐ ***(logic, set theory & relation)*** Synonymous with ${fref("/01-programming-language-theory/02-concepts/rule-schema.td")}.

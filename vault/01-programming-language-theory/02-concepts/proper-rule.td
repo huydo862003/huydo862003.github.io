@@ -8,4 +8,4 @@ tags:
   - 'set theory & relation'
 ---
 
-An ${fref("/01-programming-language-theory/02-concepts/inference-rule.td")} that is not an ${fref("/01-programming-language-theory/02-concepts/axiom.td")}, in other words, has at least one ${fref("/01-programming-language-theory/02-concepts/premise.td")}s.
+⭐ ***(logic, set theory & relation)*** An ${fref("/01-programming-language-theory/02-concepts/inference-rule.td")} that is not an ${fref("/01-programming-language-theory/02-concepts/axiom.td")}, in other words, has at least one ${fref("/01-programming-language-theory/02-concepts/premise.td")}s.

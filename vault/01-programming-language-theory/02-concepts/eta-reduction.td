@@ -6,9 +6,6 @@ status: 'learning'
 tags:
   - 'lambda calculus'
   - 'semantics'
-tags:
-  - 'lambda calculus'
-  - 'semantics'
 ---
 
-The transformation of  $\lambda x.\ t\ x$  to $t$ where $x \notin FV(f)$ - eliminating a redundant ${fref("/01-programming-language-theory/02-concepts/lambda-abstraction.td")} when a function simply passes its argument unchanged to another function.
+⭐ ***(lambda calculus, semantics)*** The transformation of  $\lambda x.\ t\ x$  to $t$ where $x \notin FV(f)$ - eliminating a redundant ${fref("/01-programming-language-theory/02-concepts/lambda-abstraction.td")} when a function simply passes its argument unchanged to another function.

@@ -3,7 +3,11 @@ _type: PltConcept
 _label: 'Pure untyped lambda calculus syntactic category'
 journey: fref("/01-programming-language-theory/index.td")
 status: 'learning'
+tags:
+  - 'lambda calculus'
+  - 'syntax & grammar'
 ---
+⭐ ***(lambda calculus, syntax & grammar)*** The syntactic categories of pure untyped lambda calculus: terms $t$ (variables, abstractions, applications) and values $v$ (lambda abstractions only).
 
 $$
 \begin{array}{l r c l}

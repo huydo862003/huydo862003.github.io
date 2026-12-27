@@ -5,13 +5,9 @@ journey: fref("/01-programming-language-theory/index.td")
 status: 'mastered'
 tags:
   - 'programming paradigm'
-tags:
-  - 'programming paradigm'
 ---
 
-::: info
-(Programming paradigm) A technique in the ${fref("/01-programming-language-theory/02-concepts/class-pattern.td")} that allows members of a class to reference their owner objects.
-:::
+⭐ ***(programming paradigm)*** A technique in the ${fref("/01-programming-language-theory/02-concepts/class-pattern.td")} that allows members of a class to reference their owner objects.
 
 - Self-reference with mutation
 

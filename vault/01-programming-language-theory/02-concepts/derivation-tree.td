@@ -10,4 +10,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A specific visualization of a specific proof that $t \to t'$.
+⭐ ***(linguistics, logic, set theory & relation, syntax & grammar)*** A specific visualization of a specific proof that $t \to t'$.

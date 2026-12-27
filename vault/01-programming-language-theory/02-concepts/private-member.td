@@ -9,4 +9,4 @@ tags:
   - 'programming paradigm'
 ---
 
-A class member that is only accessible from within the class itself, providing encapsulation by hiding implementation details from external code.
+⭐ ***(design principle, language feature/design, programming paradigm)*** A class member that is only accessible from within the class itself, providing encapsulation by hiding implementation details from external code.

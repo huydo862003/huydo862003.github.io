@@ -7,4 +7,4 @@ tags:
   - 'language feature/design'
 ---
 
-A function that accepts or returns another function.
+⭐ ***(language feature/design)*** A function that accepts or returns another function.

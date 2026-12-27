@@ -6,9 +6,6 @@ status: 'mastered'
 tags:
   - 'lambda calculus'
   - 'semantics'
-tags:
-  - 'lambda calculus'
-  - 'semantics'
 ---
 
-A desirable property of a ${fref("/01-programming-language-theory/02-concepts/lambda-calculus.td")} where each term always evaluates to the same term in a single step.
+⭐ ***(lambda calculus, semantics)*** A desirable property of a ${fref("/01-programming-language-theory/02-concepts/lambda-calculus.td")} where each term always evaluates to the same term in a single step.

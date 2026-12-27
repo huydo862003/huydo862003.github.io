@@ -8,6 +8,4 @@ tags:
   - 'programming paradigm'
 ---
 
-A programming paradigm centered on pure functions, immutability, and expressions rather than statements, treating computation as evaluation of mathematical functions.
-
-A **programming paradigm** centered on pure functions, immutability, and ${fref("/01-programming-language-theory/02-concepts/expression.td")}s rather than ${fref("/01-programming-language-theory/02-concepts/statement.td")}s, treating computation as evaluation of mathematical functions.
+⭐ ***(programming paradigm)*** A **programming paradigm** centered on pure functions, immutability, and ${fref("/01-programming-language-theory/02-concepts/expression.td")}s rather than ${fref("/01-programming-language-theory/02-concepts/statement.td")}s, treating computation as evaluation of mathematical functions.

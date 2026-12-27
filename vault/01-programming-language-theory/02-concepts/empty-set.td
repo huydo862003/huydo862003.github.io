@@ -7,4 +7,4 @@ tags:
   - 'set theory & relation'
 ---
 
-A set with no element.
+⭐ ***(set theory & relation)*** A set with no element.

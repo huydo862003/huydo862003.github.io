@@ -3,7 +3,11 @@ _type: PltConcept
 _label: 'Capture avoiding substitution variable capture'
 journey: fref("/01-programming-language-theory/index.td")
 status: 'learning'
+tags:
+  - 'lambda calculus'
+  - 'semantics'
 ---
+⭐ ***(lambda calculus, semantics)*** A substitution $[s/x]$ that avoids capturing free variables: when substituting $s$ for $x$ in $\lambda y. t$, the bound variable $y$ is renamed if $y \in FV(s)$, ensuring no free variable of $s$ becomes accidentally bound.
 
 Rules in ${fref("/01-programming-language-theory/02-concepts/pure-untyped-lambda-calculus.td")}:
 
@@ -17,7 +21,7 @@ $$
 $$
 
 - $[x \to s](t_1\ t_2) = [x \to s]t_1\ [x \to s]t_2$
-- Practical foundations for programming languages 's notation
+- ${fref("/01-programming-language-theory/01-books/02-practical-foundations-for-programming-languages/index.td")} 's notation
 
     A substitution $[b / x]$ is a ${fref("/01-programming-language-theory/02-concepts/partial-function.td")} on the set of ${fref("/01-programming-language-theory/02-concepts/abstract-syntax-tree-ast.td")}s $\mathcal{A}$. Given the set of variables $\mathcal{X}$ and an AST $a \in \mathcal{A}$:
 

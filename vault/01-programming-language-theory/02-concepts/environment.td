@@ -11,9 +11,7 @@ tags:
   - 'semantics'
 ---
 
-::: info
-(${fref("/01-programming-language-theory/02-concepts/lambda-calculus.td")}, Semantics) A finite map from variables to values, used to track substitutions during evaluation.
-:::
+⭐ ***(compiler implementation, lambda calculus, runtime, semantics)*** (${fref("/01-programming-language-theory/02-concepts/lambda-calculus.td")}, Semantics) A finite map from variables to values, used to track substitutions during evaluation.
 
 - Written as: `\{x ↦ 5, y ↦ 3\}` or `[x := 5, y := 3]`.
 - Extended when entering a function body: `env[x ↦ v]`.

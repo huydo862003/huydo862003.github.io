@@ -9,6 +9,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A language construct that deconstructs ${fref("/01-programming-language-theory/02-concepts/algebraic-data-type.td")} values by variant, binding fields to variables and enabling the type checker to refine types in each branch - safer than raw predicates + accessors.
-
-A language construct that **deconstructs** algebraic datatype values by variant, binding fields to variables and enabling the type checker to **refine types** in each branch - safer than raw predicates + accessors.
+⭐ ***(language feature/design, syntax & grammar)*** A language construct that **deconstructs** ${fref("/01-programming-language-theory/02-concepts/algebraic-data-type.td")} values by variant, binding fields to variables and enabling the type checker to **refine types** in each branch - safer than raw predicates + accessors.

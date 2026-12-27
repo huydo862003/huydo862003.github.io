@@ -10,4 +10,4 @@ tags:
   - 'set theory & relation'
 ---
 
-A relation defining a single atomic reduction, mapping a term to its immediate successor by applying exactly one reduction rule. The relation is denoted using the symbol $\to$.
+⭐ ***(logic, semantics, set theory & relation)*** A relation defining a single atomic reduction, mapping a term to its immediate successor by applying exactly one reduction rule. The relation is denoted using the symbol $\to$.

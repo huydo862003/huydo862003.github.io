@@ -9,6 +9,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A reduction step that replaces a defined name with its definition body, expanding abbreviations to expose underlying structure.
-
-A **reduction step** that replaces a defined name with its definition body, expanding abbreviations to expose underlying structure.
+⭐ ***(semantics, syntax & grammar, language feature/design)*** A **reduction step** that replaces a defined name with its definition body, expanding abbreviations to expose underlying structure.

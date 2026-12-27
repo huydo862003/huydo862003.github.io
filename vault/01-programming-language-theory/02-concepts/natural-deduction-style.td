@@ -10,4 +10,4 @@ tags:
   - 'proof/reason technique'
 ---
 
-A presentation of ${fref("/01-programming-language-theory/02-concepts/logical-system.td")}s where ${fref("/01-programming-language-theory/02-concepts/inference-rule.td")}s are organized into ${fref("/01-programming-language-theory/02-concepts/introduction-rule.td")} and ${fref("/01-programming-language-theory/02-concepts/elimination-rule.td")} for each connective, with proofs structured as trees that introduce and discharge assumptions.
+⭐ ***(formal system, logic, proof/reason technique)*** A presentation of ${fref("/01-programming-language-theory/02-concepts/logical-system.td")}s where ${fref("/01-programming-language-theory/02-concepts/inference-rule.td")}s are organized into ${fref("/01-programming-language-theory/02-concepts/introduction-rule.td")} and ${fref("/01-programming-language-theory/02-concepts/elimination-rule.td")} for each connective, with proofs structured as trees that introduce and discharge assumptions.

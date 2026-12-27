@@ -8,6 +8,4 @@ tags:
   - 'type theory'
 ---
 
-An algebraic datatype with multiple ${fref("/01-programming-language-theory/02-concepts/type-variant.td")}s combined via "or" - a value is one of the variants, each with its own ${fref("/01-programming-language-theory/02-concepts/constructor-tag.td")} (e.g., BT = mt | node).
-
-An algebraic datatype with **multiple ${fref("/01-programming-language-theory/02-concepts/type-variant.td")}**s combined via "or" - a value is **one of** the variants, each with its own **${fref("/01-programming-language-theory/02-concepts/constructor-tag.td")}** (e.g., `BT = mt | node`).
+⭐ ***(type theory, language feature/design)*** An algebraic datatype with **multiple ${fref("/01-programming-language-theory/02-concepts/type-variant.td")}**s combined via "or" - a value is **one of** the variants, each with its own **${fref("/01-programming-language-theory/02-concepts/constructor-tag.td")}** (e.g., `BT = mt | node`).

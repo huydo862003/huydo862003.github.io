@@ -7,6 +7,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A parsing rule that determines which operator binds tighter (e.g., `*` before `+` makes `1 + 2 * 3` parse as `1 + (2 * 3)`).
-
-A **parsing rule** that determines which operator binds tighter (e.g., `*` before `+` makes `1 + 2 * 3` parse as `1 + (2 * 3)`).
+⭐ ***(syntax & grammar)*** A **parsing rule** that determines which operator binds tighter (e.g., `*` before `+` makes `1 + 2 * 3` parse as `1 + (2 * 3)`).

@@ -7,4 +7,4 @@ tags:
   - 'set theory & relation'
 ---
 
-An unary n-place relation $P$, $(s) \in P$  is typically written as $P(s)$.
+⭐ ***(set theory & relation)*** An unary n-place relation $P$, $(s) \in P$  is typically written as $P(s)$.

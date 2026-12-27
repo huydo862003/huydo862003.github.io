@@ -9,7 +9,7 @@ tags:
   - 'type theory'
 ---
 
-Fully untyped <---------------> Fully typed
+⭐ ***(language feature/design, semantics, type theory)*** Fully untyped <---------------> Fully typed
 
 ```scheme
 Fully untyped <---------------> Fully typed

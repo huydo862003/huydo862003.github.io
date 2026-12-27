@@ -10,4 +10,4 @@ tags:
   - 'set theory & relation'
 ---
 
-A proof technique for ${fref("/01-programming-language-theory/02-concepts/judgment-form.td")}s that starts with an ${fref("/01-programming-language-theory/02-concepts/axiom.td")} and tries to derive the desired judgment.
+⭐ ***(logic, proof/reason technique, set theory & relation)*** A proof technique for ${fref("/01-programming-language-theory/02-concepts/judgment-form.td")}s that starts with an ${fref("/01-programming-language-theory/02-concepts/axiom.td")} and tries to derive the desired judgment.

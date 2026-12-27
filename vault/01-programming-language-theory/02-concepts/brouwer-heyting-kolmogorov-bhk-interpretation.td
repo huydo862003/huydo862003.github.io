@@ -6,12 +6,9 @@ status: 'learning'
 tags:
   - 'logic'
   - 'semantics'
-tags:
-  - 'logic'
-  - 'semantics'
 ---
 
-Motivation. Classical logic tells you *that* something exists, not *how* to find it. BHK says to prove something exists, you must exhibit a ${fref("/01-programming-language-theory/02-concepts/witness.td")}.
+⭐ ***(logic, semantics)*** Motivation. Classical logic tells you *that* something exists, not *how* to find it. BHK says to prove something exists, you must exhibit a ${fref("/01-programming-language-theory/02-concepts/witness.td")}.
 
 - ${fref("/01-programming-language-theory/02-concepts/intuitionistic-constructive-logic.td")} is syntax-the formal rules.
 - BHK is semantics-what those rules *mean*.

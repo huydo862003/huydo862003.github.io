@@ -9,6 +9,4 @@ tags:
   - 'programming paradigm'
 ---
 
-A recursion scheme that decomposes data along its ${fref("/01-programming-language-theory/02-concepts/constructor.td")}s, guaranteeing termination by recursing only on structurally smaller subterms.
-
-A **recursion scheme** that decomposes data along its constructors, guaranteeing termination by recursing only on structurally smaller subterms.
+⭐ ***(language feature/design, programming paradigm, data structure & algorithm)*** A **recursion scheme** that decomposes data along its constructors, guaranteeing termination by recursing only on structurally smaller subterms.

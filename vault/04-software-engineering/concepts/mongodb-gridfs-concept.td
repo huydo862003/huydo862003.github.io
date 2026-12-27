@@ -7,7 +7,7 @@ tags:
   - 'database'
 ---
 
-MongoDB's built-in specification for storing files that exceed the 16 MB BSON document limit. Splits files into chunks across two collections.
+⭐ ***(database)*** MongoDB's built-in specification for storing files that exceed the 16 MB BSON document limit. Splits files into chunks across two collections.
 
 ## How It Works
 

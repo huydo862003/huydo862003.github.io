@@ -7,4 +7,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-The specification of how many variables a subterm binds and what ${fref("/01-programming-language-theory/02-concepts/sort.td")}s (types) those variables have.
+⭐ ***(syntax & grammar)*** The specification of how many variables a subterm binds and what ${fref("/01-programming-language-theory/02-concepts/sort.td")}s (types) those variables have.

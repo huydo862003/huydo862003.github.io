@@ -10,6 +10,4 @@ tags:
   - 'type theory'
 ---
 
-According to Types and programming languages, the class of undefined or undesirable behaviors that a ${fref("/01-programming-language-theory/02-concepts/type-system.td")} is designed to prevent - whether they are actually eliminated depends on the soundness of the type system.
-
-According to Types and programming languages, the class of undefined or undesirable behaviors that a type system is designed to prevent - **whether they are actually eliminated depends on the soundness of the type system**.
+⭐ ***(language feature/design, runtime, type theory)*** According to Types and programming languages, the class of undefined or undesirable behaviors that a ${fref("/01-programming-language-theory/02-concepts/type-system.td")} is designed to prevent - **whether they are actually eliminated depends on the soundness of the type system**.

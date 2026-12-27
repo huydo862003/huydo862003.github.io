@@ -11,6 +11,4 @@ tags:
   - 'type theory'
 ---
 
-A type $X$ that can be used wherever type $Y$ is expected - $X$ is \"more specific\" than $Y$.
-
-A type $X$ that can be **used wherever** type $Y$ is expected - $X$ is "more specific" than $Y$.
+⭐ ***(programming paradigm, semantics, set theory & relation, type theory, language feature/design)*** A type $X$ that can be **used wherever** type $Y$ is expected - $X$ is "more specific" than $Y$.

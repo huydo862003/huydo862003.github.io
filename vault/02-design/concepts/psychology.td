@@ -7,4 +7,4 @@ tags:
   - 'design psychology'
 ---
 
-The scientific study of the human mind and its functions.
+⭐ ***(design psychology)*** The scientific study of the human mind and its functions.

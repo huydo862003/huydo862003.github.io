@@ -6,10 +6,9 @@ status: 'learning'
 tags:
   - 'design principle'
   - 'type theory'
-tags:
-  - 'design principle'
-  - 'type theory'
 ---
+
+⭐ ***(design principle, type theory)*** The information loss that occurs when a richer structural type is collapsed to a boolean - once you have a `bool`, the witness that produced it is discarded, forcing later code to re-derive what was already known.
 
 -> The boolean discards it; you must later \"remember\" what it meant.
 

@@ -7,6 +7,4 @@ tags:
   - 'set theory & relation'
 ---
 
-A property of a function where applying it twice returns the original value (i.e., f(f(x)) = x).
-
-A **property** of a function where applying it twice returns the original value (i.e., `f(f(x)) = x`).
+⭐ ***(set theory & relation)*** A **property** of a function where applying it twice returns the original value (i.e., `f(f(x)) = x`).

@@ -10,4 +10,4 @@ tags:
   - 'set theory & relation'
 ---
 
-A proof technique with a base case and an inductive step that assumes the property holds for the immediate predecessor to prove it for the successor.
+⭐ ***(order & lattice theory, proof/reason technique, set theory & relation)*** A proof technique with a base case and an inductive step that assumes the property holds for the immediate predecessor to prove it for the successor.

@@ -8,4 +8,4 @@ tags:
   - 'language feature/design'
 ---
 
-The property of a mathematical problem that can be solved by a program.
+⭐ ***(computation theory, language feature/design)*** The property of a mathematical problem that can be solved by a program.

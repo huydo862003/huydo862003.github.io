@@ -10,4 +10,4 @@ tags:
   - 'type theory'
 ---
 
-The automatic deduction of types from program context without explicit annotations, using constraint solving or unification algorithms (e.g., ${fref("/01-programming-language-theory/02-concepts/hindley-milner-system.td")}) to determine (usually) the most general types.
+⭐ ***(language feature/design, program analysis, type theory)*** The automatic deduction of types from program context without explicit annotations, using constraint solving or unification algorithms (e.g., ${fref("/01-programming-language-theory/02-concepts/hindley-milner-system.td")}) to determine (usually) the most general types.

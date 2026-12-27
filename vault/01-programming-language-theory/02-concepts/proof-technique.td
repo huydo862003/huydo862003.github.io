@@ -10,6 +10,4 @@ tags:
   - 'proof/reason technique'
 ---
 
-::: info
-(Formal system, Proof/Reason technique, Language feature/design, Programming paradigm) [Rocq] In Rocq, a **conceptual strategy** for proving goals (like induction or case analysis), typically realized by corresponding tactics.
-:::
+⭐ ***(language feature/design, proof/reason technique, programming paradigm, logic)*** [Rocq] In Rocq, a **conceptual strategy** for proving goals (like induction or case analysis), typically realized by corresponding tactics.

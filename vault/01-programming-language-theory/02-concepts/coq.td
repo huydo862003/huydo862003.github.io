@@ -10,6 +10,4 @@ tags:
   - 'proof/reason technique'
 ---
 
-Tools: Rocq (formerly Coq)
-
-- (Programming paradigm, Language feature/design, Formal system, Proof/Reason technique) The **former name** of the ${fref("/01-programming-language-theory/02-concepts/rocq.td")} proof assistant (1984-2024), still widely used in literature and older documentation.
+⭐ ***(programming paradigm, language feature/design, formal system, proof/reason technique)*** The **former name** of the ${fref("/01-programming-language-theory/02-concepts/rocq.td")} proof assistant (1984-2024), still widely used in literature and older documentation.

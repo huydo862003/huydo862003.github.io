@@ -9,9 +9,7 @@ tags:
   - 'syntax & grammar'
 ---
 
-::: info
-(Syntax & Grammar, Linguistics) The process of classifying texts into ${fref("/01-programming-language-theory/02-concepts/syntactic-category.td")}s.
-:::
+⭐ ***(syntax & grammar, linguistics, compiler implementation)*** The process of classifying texts into ${fref("/01-programming-language-theory/02-concepts/syntactic-category.td")}s.
 
 - Removing comments and whitespaces.
 - Categorizing tokens.

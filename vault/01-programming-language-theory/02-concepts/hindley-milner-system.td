@@ -10,6 +10,6 @@ tags:
   - 'type theory'
 ---
 
-A type system with complete type inference via constraint generation and unification - automatically determines the most general (principal) type for all expressions without annotations; basis for ML,
+⭐ ***(formal system)*** A type system with complete type inference via constraint generation and unification - automatically determines the most general (principal) type for all expressions without annotations; basis for ML,
 
-A ${fref("/01-programming-language-theory/02-concepts/type-system.td")} with **complete type inference** via **constraint generation** and **unification** - automatically determines the **most general (principal) type** for all expressions without annotations; basis for ML, OCaml, Haskell.
+⭐ ***(language feature/design, type theory)*** A ${fref("/01-programming-language-theory/02-concepts/type-system.td")} with **complete type inference** via **constraint generation** and **unification** - automatically determines the **most general (principal) type** for all expressions without annotations; basis for ML, OCaml, Haskell.

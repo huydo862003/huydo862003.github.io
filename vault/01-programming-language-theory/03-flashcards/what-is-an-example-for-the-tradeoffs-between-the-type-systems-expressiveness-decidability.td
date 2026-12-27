@@ -1,6 +1,6 @@
 ---
 _type: PltFlashcard
-_label: "What is an example for the tradeoffs between the type system's expressiveness & "
+_label: 'What is an example for the tradeoffs between the type system\'s expressiveness & '
 books:
   - fref("/01-programming-language-theory/01-books/04-programming-languages-application-and-interpretation/05-chapter-5-types.td")
 tags:

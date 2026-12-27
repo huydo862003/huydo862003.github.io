@@ -12,4 +12,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-An induction technique in which to prove a specific property about a ${fref("/01-programming-language-theory/02-concepts/derivation.td")}, we take the ${fref("/01-programming-language-theory/02-concepts/inductive-hypothesis.td")} is that every smaller derivations satisfy that property.
+⭐ ***(linguistics, logic, proof/reason technique, set theory & relation, syntax & grammar)*** An induction technique in which to prove a specific property about a ${fref("/01-programming-language-theory/02-concepts/derivation.td")}, we take the ${fref("/01-programming-language-theory/02-concepts/inductive-hypothesis.td")} is that every smaller derivations satisfy that property.

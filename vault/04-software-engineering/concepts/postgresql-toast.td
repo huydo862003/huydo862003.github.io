@@ -7,7 +7,7 @@ tags:
   - 'database'
 ---
 
-The Oversized-Attribute Storage Technique. PostgreSQL's mechanism for handling large column values that exceed the page size (8 KB).
+⭐ ***(database)*** The Oversized-Attribute Storage Technique. PostgreSQL's mechanism for handling large column values that exceed the page size (8 KB).
 
 ## How It Works
 

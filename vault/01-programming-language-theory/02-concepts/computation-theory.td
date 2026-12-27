@@ -5,10 +5,8 @@ journey: fref("/01-programming-language-theory/index.td")
 status: 'mastered'
 tags:
   - 'computation theory'
-tags:
-  - 'computation theory'
 ---
 
-The branch of theoretical computer science studying what can be computed and with what resources - includes models of computation (Turing machines, ${fref("/01-programming-language-theory/02-concepts/lambda-calculus.td")}), ${fref("/01-programming-language-theory/02-concepts/decidability.td")} (halting problem, Ric
+⭐ ***(computation theory)*** The branch of theoretical computer science studying what can be computed and with what resources - includes models of computation (Turing machines, ${fref("/01-programming-language-theory/02-concepts/lambda-calculus.td")}), ${fref("/01-programming-language-theory/02-concepts/decidability.td")} (halting problem, Ric
 
-The branch of theoretical computer science studying **what can be computed** and **with what resources** - includes models of computation (Turing machines, lambda calculus), decidability (halting problem, Rice's theorem), complexity classes (P, NP), and the Chomsky hierarchy of formal languages.
+⭐ ***(computation theory)*** The branch of theoretical computer science studying **what can be computed** and **with what resources** - includes models of computation (Turing machines, lambda calculus), decidability (halting problem, Rice's theorem), complexity classes (P, NP), and the Chomsky hierarchy of formal languages.

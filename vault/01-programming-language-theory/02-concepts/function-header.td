@@ -8,4 +8,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-The declarative part of a function that specifies its name, ${fref("/01-programming-language-theory/02-concepts/formal-parameter.td")}s, and return type (if any), without the body implementation.
+⭐ ***(language feature/design, syntax & grammar)*** The declarative part of a function that specifies its name, ${fref("/01-programming-language-theory/02-concepts/formal-parameter.td")}s, and return type (if any), without the body implementation.

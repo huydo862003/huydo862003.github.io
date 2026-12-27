@@ -12,12 +12,8 @@ tags:
   - 'proof/reason technique'
 ---
 
-Tools: Rocq (formerly Coq)
+⭐ ***(formal system, language feature/design, logic, programming paradigm, proof/reason technique)*** Tools: Rocq (formerly Coq)
 
-::: info
-(Proof/Reason technique, Logic) A [proof technique](/programming-language-theory/02-concepts/proof-technique) that reduces expressions to simpler forms using definitional equalities, [computation rule](/programming-language-theory/02-concepts/computation-rule)s, or algebraic identities.
-:::
+⭐ ***(proof/reason technique, logic)*** A [proof technique](/programming-language-theory/02-concepts/proof-technique) that reduces expressions to simpler forms using definitional equalities, [computation rule](/programming-language-theory/02-concepts/computation-rule)s, or algebraic identities.
 
-::: info
-(Formal system, Proof/Reason technique, Language feature/design, Programming paradigm) [Rocq] A Proof technique in Rocq (via `simpl` or `reflexivity`) that reduces expressions using Computation rules (unfolding, beta reduction, pattern matching).
-:::
+⭐ ***(formal system, proof/reason technique, language feature/design, programming paradigm)*** [Rocq] A Proof technique in Rocq (via `simpl` or `reflexivity`) that reduces expressions using Computation rules (unfolding, beta reduction, pattern matching).

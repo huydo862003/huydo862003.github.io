@@ -6,9 +6,6 @@ status: 'mastered'
 tags:
   - 'computation theory'
   - 'logic'
-tags:
-  - 'computation theory'
-  - 'logic'
 ---
 
-A property of a problem or language where an algorithm exists that can always determine the correct yes/no answer in finite time for any input.
+⭐ ***(computation theory, logic)*** A property of a problem or language where an algorithm exists that can always determine the correct yes/no answer in finite time for any input.

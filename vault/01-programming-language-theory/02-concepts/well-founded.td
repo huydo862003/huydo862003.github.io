@@ -7,4 +7,4 @@ tags:
   - 'order & lattice theory'
 ---
 
-The property of a ${fref("/01-programming-language-theory/02-concepts/preorder.td")} whose strict part ($a < b \iff a \le b\land b \not\le a$ ) admits no infinite descending chains, ensuring every non-empty subset has a minimal element.
+⭐ ***(order & lattice theory)*** The property of a ${fref("/01-programming-language-theory/02-concepts/preorder.td")} whose strict part ($a < b \iff a \le b\land b \not\le a$ ) admits no infinite descending chains, ensuring every non-empty subset has a minimal element.

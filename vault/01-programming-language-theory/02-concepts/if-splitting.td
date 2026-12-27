@@ -14,6 +14,4 @@ tags:
   - 'type theory'
 ---
 
-A type system mechanism where conditionals narrow union types based on predicates - after if (mt? t), the type of t refines from BT (union) to just mt in that branch, implementing Flow-sensitive typin
-
-A type system mechanism where **conditionals narrow union types** based on predicates - after `if (mt? t)`, the type of `t` refines from `BT` (union) to just `mt` in that branch, implementing ${fref("/01-programming-language-theory/02-concepts/flow-sensitive-typing.td")}.
+⭐ ***(metaprogramming/self-reflection, program analysis, programming paradigm, runtime, semantics, type theory, language feature/design)*** A type system mechanism where **conditionals narrow union types** based on predicates - after `if (mt? t)`, the type of `t` refines from `BT` (union) to just `mt` in that branch, implementing ${fref("/01-programming-language-theory/02-concepts/flow-sensitive-typing.td")}.

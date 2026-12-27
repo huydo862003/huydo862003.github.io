@@ -8,4 +8,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-[Rocq] A **top-level directive** in Rocq that controls the environment (like `Definition`, `Theorem`, `Print`, `Check`) rather than operating within a proof.
+⭐ ***(language feature/design, syntax & grammar)*** [Rocq] A **top-level directive** in Rocq that controls the environment (like `Definition`, `Theorem`, `Print`, `Check`) rather than operating within a proof.

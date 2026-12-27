@@ -10,4 +10,4 @@ tags:
   - 'syntax & grammar'
 ---
 
-A ${fref("/01-programming-language-theory/02-concepts/term.td")} in ${fref("/01-programming-language-theory/02-concepts/normal-form.td")} that is not deemed a bad state.
+⭐ ***(language feature/design, semantics, syntax & grammar)*** A ${fref("/01-programming-language-theory/02-concepts/term.td")} in ${fref("/01-programming-language-theory/02-concepts/normal-form.td")} that is not deemed a bad state.

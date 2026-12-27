@@ -7,4 +7,4 @@ tags:
   - 'data structure & algorithm'
 ---
 
-A contiguous, dynamically-sized array data structure supporting indexed access and operations like append, typically allocated on the ${fref("/01-programming-language-theory/02-concepts/heap.td")}.
+⭐ ***(data structure & algorithm)*** A contiguous, dynamically-sized array data structure supporting indexed access and operations like append, typically allocated on the ${fref("/01-programming-language-theory/02-concepts/heap.td")}.
