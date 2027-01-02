@@ -64,7 +64,7 @@ Their applications:
 
   - **The core of STLC**: In the simply-typed λ-calculus, $A \to B$ is the main way of building new types from old ones.
   - **Special cases of more general function types**: In fancier systems, you get:
-    - Dependent arrows ($\Pi$-types): $Πx:A. B(x)$.
+    - Dependent arrows ($\Pi$-types): $\Pi x:A.\,B(x)$.
     - Linear arrows $A⊸B$.
     - Effectful arrows $A \to_{\mathsf{IO}} B$.
     - Etc.
@@ -87,13 +87,13 @@ Their applications:
      Examples you might see:
 
      - $*$ (or `Type`) - the sort of "ordinary types".
-     - $□$ (or `Kind`) - the sort of "kinds" that classify type constructors.
+     - $\square$ (or `Kind`) - the sort of "kinds" that classify type constructors.
 
   2. **Axioms** $\mathcal{A} \subseteq \mathcal{S} \times \mathcal{S}$.
 
      These say which sorts classify which. Example:
 
-     - $(*, □)$ could mean: $*$ is itself an inhabitant of $□$, i.e. $*:  □$.
+     - $(*, \square)$ could mean: $*$ is itself an inhabitant of $\square$, i.e. $*: \square$.
 
   3. **Rules** $\mathcal{R} \subseteq \mathcal{S} \times \mathcal{S} \times \mathcal{S}$.
 
