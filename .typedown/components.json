@@ -112,6 +112,25 @@
           ]
         },
         "description": "Caption shown above the key"
+      },
+      "deck": {
+        "schema": {
+          "oneOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "const": null
+            }
+          ]
+        },
+        "description": "Deck name(s) for grouping in a deck-set\nUse an array for multiple decks"
       }
     },
     "slots": [
