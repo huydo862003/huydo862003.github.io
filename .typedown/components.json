@@ -282,6 +282,36 @@
     }
   },
   "TdChecklist": {
-    "source": "./components/TdChecklist.vue"
+    "source": "./components/TdChecklist.vue",
+    "props": {
+      "storageKey": {
+        "schema": {
+          "type": "string"
+        },
+        "description": "localStorage namespace key"
+      },
+      "reset": {
+        "schema": {
+          "oneOf": [
+            {
+              "const": "weekly"
+            },
+            {
+              "const": "monthly"
+            }
+          ]
+        },
+        "description": "Auto-reset period"
+      },
+      "label": {
+        "schema": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "description": "Optional heading label"
+      }
+    }
   }
 }

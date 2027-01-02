@@ -10,4 +10,7 @@ properties:
   concepts:
     type: list[Concept]?
     computed: (r) -> vault.from_nodes(PltConcept).filter((c) -> c.phase == r).to_list()
+  papers:
+    type: list[Paper]?
+    computed: (r) -> vault.from_nodes(PltPaper).filter((c) -> c.phase == r).to_list()
 ---
