@@ -16,6 +16,10 @@ tags:
   - "type theory"
 ---
 
+See some discussions around this: https://x.com/HSVSphere/status/2138374646965637324
+
+---
+
 Traditionally:
   - **Statically typed** programming languages enforces a static **${fref("/01-programming-language-theory/02-concepts/mandatory-type-system.td")}**.
   - **Implications**: These languages come with prebuilt types and rules of the type system.
