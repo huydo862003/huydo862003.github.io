@@ -17,4 +17,7 @@ properties:
   blogs:
     type: list[Blog]?
     computed: (r) -> vault.from_node(r).follow_back(Blog, "concepts").to_list()
+  papers:
+    type: list[PltPaper]
+    computed: (r) -> vault.from_node(r).follow_back(PltPaper, "concepts").to_list()
 ---
